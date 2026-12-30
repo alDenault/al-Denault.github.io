@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MenoEase knowledge graph</title>
+<style>
+  :root {
+    --bg: #fbf7f9; --panel: #ffffff; --ink: #2a2030; --muted: #6f6475; --line: #eadfe6;
+    --plum: #6e2a5e; --guid: #2f7d7a; --res: #c8742b; --warn: #b3261e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  #app { display: grid; grid-template-columns: 1fr 380px; height: 100vh; }
+  #graph { position: relative; min-width: 0; }
+  #net { position: absolute; inset: 0; }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); pointer-events: none; }
+  #toolbar { position: absolute; top: 12px; left: 12px; display: flex; gap: 8px; z-index: 2; }
+  #toolbar button { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; cursor: pointer; color: var(--ink); font: inherit; }
+  #toolbar button:hover { border-color: var(--plum); }
+  #focusTag { position: absolute; top: 12px; right: 12px; z-index: 2; background: var(--plum); color: #fff; border-radius: 999px; padding: 4px 12px; display: none; }
+  aside { background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 18px 18px 40px; }
+  h1 { font-size: 18px; margin: 0 0 2px; color: var(--plum); }
+  .sub { color: var(--muted); font-size: 12.5px; margin-bottom: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 14px; }
+  .stat { background: var(--bg); border-radius: 8px; padding: 6px 8px; }
+  .stat b { display: block; font-size: 17px; }
+  .stat span { font-size: 11.5px; color: var(--muted); }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 16px 0 6px; }
+  input[type=search] { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+  label.chk { display: flex; align-items: center; gap: 6px; font-size: 13px; padding: 2px 0; cursor: pointer; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: none; }
+  .bar { width: 18px; height: 3px; display: inline-block; flex: none; }
+  .types { display: grid; grid-template-columns: 1fr 1fr; }
+  .row { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+  .row input[type=range] { flex: 1; }
+  #detail { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px; }
+  #detail .hint { color: var(--muted); font-size: 13px; }
+  .dtitle { font-size: 16px; font-weight: 600; margin: 0 0 2px; }
+  .dmeta { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
+  .fact { border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; }
+  .fact .triple { font-weight: 500; }
+  .fact .rel { color: var(--plum); font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+  .badge { display: inline-block; font-size: 11px; border-radius: 999px; padding: 1px 7px; margin-right: 4px; color: #fff; }
+  .b-guidance { background: var(--guid); } .b-research { background: var(--res); } .b-conflict { background: var(--warn); }
+  .b-n { background: #8a7f8f; }
+  .ev { margin-top: 6px; font-size: 12.5px; }
+  .ev a { color: var(--plum); text-decoration: none; } .ev a:hover { text-decoration: underline; }
+  .ev q { display: block; color: var(--muted); font-style: italic; margin-top: 2px; }
+  .more { font-size: 12px; color: var(--muted); }
+  .linkish { color: var(--plum); cursor: pointer; text-decoration: underline; }
+  .note { font-size: 11.5px; color: var(--muted); margin-top: 18px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="graph">
+    <div id="net"></div>
+    <div id="loading">Laying out the graph…</div>
+    <div id="toolbar">
+      <button id="btnFit" title="Fit the whole graph on screen">Fit</button>
+      <button id="btnReset" title="Clear focus and filters">Reset</button>
+      <button id="btnPhysics" title="Freeze or unfreeze node movement">Freeze</button>
+    </div>
+    <div id="focusTag"></div>
+  </div>
+  <aside>
+    <h1>MenoEase knowledge graph</h1>
+    <div class="sub">Version 2 (sourced), frozen __FROZEN__. Every edge is a fact taken from a health page or a clinical trial, with the sentence it came from.</div>
+    <div class="stats">
+      <div class="stat"><b id="sEdges"></b><span>facts (edges)</span></div>
+      <div class="stat"><b id="sNodes"></b><span>concepts</span></div>
+      <div class="stat"><b id="sSrc"></b><span>sources</span></div>
+    </div>
+
+    <h2>Find a concept</h2>
+    <input type="search" id="search" list="names" placeholder="e.g. Hot Flashes, Black Cohosh…">
+    <datalist id="names"></datalist>
+
+    <h2>Layers</h2>
+    <label class="chk"><input type="checkbox" id="lGuid" checked><span class="bar" style="background:var(--guid)"></span><span>Guidance: public health pages (<span id="nGuid"></span>)</span></label>
+    <label class="chk"><input type="checkbox" id="lRes" checked><span class="bar" style="background:var(--res)"></span><span>Research: single clinical trials (<span id="nRes"></span>)</span></label>
+    <label class="chk"><input type="checkbox" id="onlyMulti"><span class="bar" style="background:#555;height:5px"></span>Only facts with 2+ independent sources</label>
+    <label class="chk"><input type="checkbox" id="onlyConflict"><span class="bar" style="background:var(--warn)"></span>Only facts whose sources disagree</label>
+    <div class="note" style="margin-top:4px">Dashed edge = negative finding (no effect, does not reduce, not recommended).</div>
+
+    <h2>Concept types</h2>
+    <div class="types" id="types"></div>
+
+    <h2>Declutter</h2>
+    <div class="row">Min. connections <input type="range" id="minDeg" min="1" max="10" value="1"><b id="minDegV">1</b></div>
+
+    <div id="detail"><div class="hint">Click a concept to see every fact about it and where each one came from. Double-click a concept to show only it and its neighbours. Click an edge to see one fact.</div></div>
+
+    <div class="note">Built by <code>viewer/build_viewer.py</code> from <code>output/triples.json</code>, <code>concepts.json</code> and <code>sources.json</code>. Drawing: vis-network (MIT/Apache-2.0), included so the page works offline.</div>
+  </aside>
+</div>
+
+<script>__VISJS__</script>
+<script>
+const DATA = __DATA__;
+
+const TYPE_COLORS = {
+  "Symptom": "#d0577a", "Condition": "#7a4fa3", "Medication": "#3d6fb6", "Treatment": "#2b8bb0",
+  "Intervention": "#4aa3a0", "Supplement": "#5b9a3c", "Food": "#97a93a", "Lifestyle Factor": "#3f9a6d",
+  "Life Stage": "#c9a227", "Outcome": "#8c6d52", "Biomarker": "#a0522d", "Risk Factor": "#c0392b",
+  "Population": "#7f8c8d"
+};
+const LAYER_COLORS = { guidance: "#2f7d7a", research: "#c8742b" };
+const NEGATIVE = new Set(["no_effect_on", "does_not_reduce", "does_not_increase_risk_of", "not_recommended_for"]);
+
+const el = (id) => document.getElementById(id);
+const nodeById = new Map(DATA.nodes.map((n) => [n.id, n]));
+const srcById = DATA.sources;
+
+// ---------- static panel content ----------
+el("sEdges").textContent = DATA.edges.length;
+el("sNodes").textContent = DATA.nodes.length;
+el("sSrc").textContent = Object.keys(srcById).length;
+el("nGuid").textContent = DATA.edges.filter((e) => e.layer === "guidance").length;
+el("nRes").textContent = DATA.edges.filter((e) => e.layer === "research").length;
+
+const typeCounts = {};
+DATA.nodes.forEach((n) => (typeCounts[n.type] = (typeCounts[n.type] || 0) + 1));
+const activeTypes = new Set(Object.keys(typeCounts));
+Object.keys(typeCounts).sort((a, b) => typeCounts[b] - typeCounts[a]).forEach((t) => {
+  const lab = document.createElement("label");
+  lab.className = "chk";
+  const cb = document.createElement("input");
+  cb.type = "checkbox"; cb.checked = true;
+  cb.addEventListener("change", () => { cb.checked ? activeTypes.add(t) : activeTypes.delete(t); applyFilters(); fitVisible(); });
+  const dot = document.createElement("span");
+  dot.className = "dot"; dot.style.background = TYPE_COLORS[t] || "#999";
+  lab.append(cb, dot, document.createTextNode(`${t} (${typeCounts[t]})`));
+  el("types").append(lab);
+});
+const dl = el("names");
+[...DATA.nodes].sort((a, b) => a.label.localeCompare(b.label)).forEach((n) => {
+  const o = document.createElement("option"); o.value = n.label; dl.append(o);
+});
+
+// ---------- graph ----------
+const degree = new Map();
+DATA.edges.forEach((e) => { degree.set(e.from, (degree.get(e.from) || 0) + 1); degree.set(e.to, (degree.get(e.to) || 0) + 1); });
+
+const short = (s, n = 34) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+const nodes = new vis.DataSet(DATA.nodes.map((n) => {
+  const d = degree.get(n.id) || 0;
+  return {
+    id: n.id, label: short(n.label), title: `${n.label}\n${n.type}${n.cui ? " · UMLS " + n.cui : ""}\n${d} facts`,
+    value: d, color: { background: TYPE_COLORS[n.type] || "#999", border: "#ffffff",
+      highlight: { background: TYPE_COLORS[n.type] || "#999", border: "#2a2030" } },
+    font: { size: d >= 15 ? 18 : 12, color: "#2a2030", strokeWidth: 3, strokeColor: "#fbf7f9" },
+  };
+}));
+const edges = new vis.DataSet(DATA.edges.map((e) => ({
+  id: e.id, from: e.from, to: e.to,
+  title: `${nodeById.get(e.from).label}  —${e.rel}→  ${nodeById.get(e.to).label}\n${e.layer}${e.n > 1 ? " · " + e.n + " sources" : ""}${e.conflict ? " · sources disagree" : ""}`,
+  color: { color: e.conflict ? "#b3261e" : LAYER_COLORS[e.layer], opacity: 0.55, highlight: "#2a2030" },
+  width: Math.min(1 + (e.n - 1) * 1.5, 5),
+  dashes: NEGATIVE.has(e.rel),
+  arrows: { to: { enabled: true, scaleFactor: 0.45 } },
+})));
+
+const net = new vis.Network(el("net"), { nodes, edges }, {
+  nodes: { shape: "dot", scaling: { min: 6, max: 42, label: { enabled: false } }, borderWidth: 1.5 },
+  edges: { smooth: { type: "continuous" }, selectionWidth: 2 },
+  physics: { solver: "forceAtlas2Based", forceAtlas2Based: { gravitationalConstant: -60, springLength: 90, avoidOverlap: 0.3 },
+             stabilization: { iterations: 400 } },
+  interaction: { hover: true, tooltipDelay: 120, hideEdgesOnDrag: true, navigationButtons: false },
+});
+net.once("stabilizationIterationsDone", () => {
+  el("loading").style.display = "none";
+  net.setOptions({ physics: false }); physicsOn = false; el("btnPhysics").textContent = "Unfreeze";
+});
+
+// ---------- filters ----------
+let focusId = null;
+function edgeVisible(e) {
+  if (e.layer === "guidance" && !el("lGuid").checked) return false;
+  if (e.layer === "research" && !el("lRes").checked) return false;
+  if (el("onlyMulti").checked && e.n < 2) return false;
+  if (el("onlyConflict").checked && !e.conflict) return false;
+  const a = nodeById.get(e.from), b = nodeById.get(e.to);
+  if (!activeTypes.has(a.type) || !activeTypes.has(b.type)) return false;
+  if (focusId && e.from !== focusId && e.to !== focusId) return false;
+  return true;
+}
+function applyFilters() {
+  const minDeg = +el("minDeg").value;
+  el("minDegV").textContent = minDeg;
+  const visEdges = DATA.edges.filter(edgeVisible);
+  const deg = new Map();
+  visEdges.forEach((e) => { deg.set(e.from, (deg.get(e.from) || 0) + 1); deg.set(e.to, (deg.get(e.to) || 0) + 1); });
+  const keep = new Set();
+  deg.forEach((d, id) => { if (d >= minDeg || id === focusId) keep.add(id); });
+  const shownEdges = new Set(visEdges.filter((e) => keep.has(e.from) && keep.has(e.to)).map((e) => e.id));
+  // a node stays only if one of its edges survived the degree cut
+  const used = new Set();
+  DATA.edges.forEach((e) => { if (shownEdges.has(e.id)) { used.add(e.from); used.add(e.to); } });
+  if (focusId) used.add(focusId);
+  nodes.update(DATA.nodes.map((n) => ({ id: n.id, hidden: !used.has(n.id) })));
+  edges.update(DATA.edges.map((e) => ({ id: e.id, hidden: !shownEdges.has(e.id) })));
+}
+function fitVisible() {
+  setTimeout(() => net.fit({ nodes: nodes.getIds({ filter: (x) => !x.hidden }), animation: { duration: 500 } }), 50);
+}
+["lGuid", "lRes", "onlyMulti", "onlyConflict"].forEach((id) => el(id).addEventListener("change", () => { applyFilters(); fitVisible(); }));
+el("minDeg").addEventListener("input", applyFilters);
+el("minDeg").addEventListener("change", fitVisible);
+
+// ---------- detail panel ----------
+function sourceBlock(s) {
+  const wrap = document.createElement("div");
+  wrap.className = "ev";
+  const src = srcById[s[0]] || {};
+  const a = document.createElement("a");
+  a.href = src.url || "#"; a.target = "_blank"; a.rel = "noopener";
+  a.textContent = `${src.publisher || s[0]}: ${src.title || ""}`;
+  const q = document.createElement("q");
+  q.textContent = s[1];
+  wrap.append(a, q);
+  return wrap;
+}
+function factCard(e, limit = 3) {
+  const card = document.createElement("div");
+  card.className = "fact";
+  const tri = document.createElement("div");
+  tri.className = "triple";
+  const h = document.createElement("span"); h.className = "linkish"; h.textContent = nodeById.get(e.from).label;
+  h.onclick = () => selectNode(e.from);
+  const r = document.createElement("span"); r.className = "rel"; r.textContent = `  ${e.rel}  `;
+  const t = document.createElement("span"); t.className = "linkish"; t.textContent = nodeById.get(e.to).label;
+  t.onclick = () => selectNode(e.to);
+  tri.append(h, r, t);
+  const badges = document.createElement("div");
+  badges.style.margin = "4px 0 0";
+  const b = (cls, txt) => { const s = document.createElement("span"); s.className = "badge " + cls; s.textContent = txt; badges.append(s); };
+  b("b-" + e.layer, e.layer === "research" ? "research · one trial" : "guidance");
+  if (e.n > 1) b("b-n", `${e.n} independent sources`);
+  if (e.conflict) b("b-conflict", "sources disagree");
+  const idTag = document.createElement("span"); idTag.className = "more"; idTag.textContent = e.id; badges.append(idTag);
+  card.append(tri, badges);
+  e.src.slice(0, limit).forEach((s) => card.append(sourceBlock(s)));
+  if (e.src.length > limit) { const m = document.createElement("div"); m.className = "more"; m.textContent = `+ ${e.src.length - limit} more supporting sentences (click the edge to see all)`; card.append(m); }
+  return card;
+}
+function showNode(id) {
+  const n = nodeById.get(id);
+  const box = el("detail"); box.replaceChildren();
+  const ttl = document.createElement("div"); ttl.className = "dtitle"; ttl.textContent = n.label;
+  const meta = document.createElement("div"); meta.className = "dmeta";
+  const mine = DATA.edges.filter((e) => e.from === id || e.to === id);
+  meta.textContent = `${n.type} · ${n.cui ? "UMLS " + n.cui + (n.umls ? " (" + n.umls + ")" : "") : "not mapped to UMLS"} · ${mine.length} facts`;
+  box.append(ttl, meta);
+  mine.sort((a, b) => (a.layer === b.layer ? b.n - a.n : a.layer === "guidance" ? -1 : 1)).forEach((e) => box.append(factCard(e)));
+}
+function showEdge(eid) {
+  const e = DATA.edges.find((x) => x.id === eid);
+  const box = el("detail"); box.replaceChildren();
+  const ttl = document.createElement("div"); ttl.className = "dtitle"; ttl.textContent = "One fact";
+  box.append(ttl, factCard(e, Infinity));
+}
+function selectNode(id) {
+  if (nodes.get(id).hidden) { focusId = null; resetFilters(false); }
+  net.selectNodes([id]);
+  net.focus(id, { scale: 1.1, animation: { duration: 500 } });
+  showNode(id);
+}
+net.on("click", (p) => {
+  if (p.nodes.length) showNode(p.nodes[0]);
+  else if (p.edges.length) showEdge(p.edges[0]);
+});
+net.on("doubleClick", (p) => {
+  if (!p.nodes.length) return;
+  focusId = p.nodes[0];
+  el("focusTag").textContent = `Showing: ${nodeById.get(focusId).label}  (Reset to see all)`;
+  el("focusTag").style.display = "block";
+  applyFilters(); fitVisible();
+  showNode(focusId);
+});
+
+el("search").addEventListener("change", (ev) => {
+  const v = ev.target.value.trim().toLowerCase();
+  const hit = DATA.nodes.find((n) => n.label.toLowerCase() === v) || DATA.nodes.find((n) => n.label.toLowerCase().includes(v));
+  if (hit) selectNode(hit.id);
+});
+
+// ---------- toolbar ----------
+let physicsOn = true;
+el("btnPhysics").onclick = () => {
+  physicsOn = !physicsOn; net.setOptions({ physics: physicsOn });
+  el("btnPhysics").textContent = physicsOn ? "Freeze" : "Unfreeze";
+};
+el("btnFit").onclick = () => net.fit({ animation: { duration: 500 } });
+function resetFilters(fit = true) {
+  focusId = null; el("focusTag").style.display = "none";
+  ["lGuid", "lRes"].forEach((id) => (el(id).checked = true));
+  ["onlyMulti", "onlyConflict"].forEach((id) => (el(id).checked = false));
+  el("minDeg").value = 1;
+  document.querySelectorAll("#types input").forEach((cb) => (cb.checked = true));
+  Object.keys(typeCounts).forEach((t) => activeTypes.add(t));
+  applyFilters();
+  if (fit) net.fit({ animation: { duration: 500 } });
+}
+el("btnReset").onclick = () => resetFilters(true);
+</script>
+</body>
+</html>

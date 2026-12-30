@@ -1,0 +1,27 @@
+# secrets
+.env
+*.key
+
+# results can contain participant notes; commit only blank templates on purpose
+eval_outputs/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
+
+# node (if the app uses it)
+node_modules/
+
+# SWAN database (built locally by agent/build_swan_db.py; ICPSR terms: do not commit)
+*.db
+*.duckdb
+data/raw/
+
+# for synthetic data csvs
+data/synthetic/*.csv

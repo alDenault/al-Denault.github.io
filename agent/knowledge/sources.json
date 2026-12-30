@@ -1,0 +1,111 @@
+{
+  "_note": "Checkable public source pages the agent may cite as [S#]. S1-S6 are the pages already used by the app (app/backend/menoease_api/writer.py). Topics are matched against the user's question and the knowledge-graph facts. Add pages here when the knowledge graph is rebuilt with sources.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mayo Clinic: Hot flashes",
+      "url": "https://www.mayoclinic.org/diseases-conditions/hot-flashes/symptoms-causes/syc-20352790",
+      "topics": [
+        "hot flash",
+        "hot flush",
+        "flushing",
+        "night sweat",
+        "vasomotor",
+        "trigger",
+        "caffeine",
+        "alcohol",
+        "spicy"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "NHS: Menopause symptoms",
+      "url": "https://www.nhs.uk/conditions/menopause/symptoms/",
+      "topics": [
+        "symptom",
+        "brain fog",
+        "memory",
+        "concentration",
+        "mood",
+        "anxiety",
+        "low mood",
+        "joint",
+        "fatigue",
+        "sleep",
+        "vaginal dryness",
+        "libido",
+        "headache",
+        "palpitation"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Mayo Clinic: Perimenopause",
+      "url": "https://www.mayoclinic.org/diseases-conditions/perimenopause/symptoms-causes/syc-20354666",
+      "topics": [
+        "perimenopause",
+        "irregular period",
+        "period",
+        "cycle",
+        "transition",
+        "bone",
+        "osteoporosis",
+        "cholesterol",
+        "heart"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "National Institute on Aging: What is menopause?",
+      "url": "https://www.nia.nih.gov/health/menopause/what-menopause",
+      "topics": [
+        "menopause",
+        "postmenopause",
+        "what is",
+        "stage",
+        "how long",
+        "bleeding after menopause"
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "NHS: Hormone replacement therapy (HRT)",
+      "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/",
+      "topics": [
+        "hrt",
+        "hormone replacement",
+        "hormone therapy",
+        "estrogen",
+        "oestrogen",
+        "progesterone",
+        "treatment",
+        "medication"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "CDC: About sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "topics": [
+        "sleep",
+        "insomnia",
+        "tired",
+        "rest",
+        "night waking"
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "ICPSR: Study of Women's Health Across the Nation (SWAN) Series",
+      "url": "https://www.icpsr.umich.edu/sites/icpsr/view/collections/253",
+      "topics": [
+        "swan",
+        "study of women's health",
+        "cohort",
+        "population",
+        "women my age",
+        "how common"
+      ]
+    }
+  ]
+}

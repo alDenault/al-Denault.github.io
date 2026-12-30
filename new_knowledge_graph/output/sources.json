@@ -1,0 +1,1373 @@
+[
+ {
+  "doc_id": "G-04643812",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/hormonetherapyformenopause.html",
+  "url_requested": "https://medlineplus.gov/hormonereplacementtherapy.html",
+  "title": "Hormone Therapy for Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-06879ddf",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/menopause-and-sexuality",
+  "url_requested": "https://womenshealth.gov/menopause/menopause-and-sexuality",
+  "title": "Menopause and sexuality",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-098f2462",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/menopause-and-your-health",
+  "url_requested": "https://womenshealth.gov/menopause/menopause-and-your-health",
+  "title": "Menopause and your health",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-0b223af0",
+  "layer": "guidance",
+  "publisher": "NICE",
+  "url": "https://www.nice.org.uk/guidance/ng23/informationforpublic",
+  "url_requested": "https://www.nice.org.uk/guidance/ng23/informationforpublic",
+  "title": "Menopause: identification and management",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-0f6f4a3b",
+  "layer": "guidance",
+  "publisher": "NICHD (NIH)",
+  "url": "https://www.nichd.nih.gov/health/topics/menopause/more_information/other-faqs",
+  "url_requested": "https://www.nichd.nih.gov/health/topics/menopause/conditioninfo/faqs",
+  "title": "Other Menopause FAQs",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-1bf86b95",
+  "layer": "guidance",
+  "publisher": "Centers for Disease Control and Prevention",
+  "url": "https://www.cdc.gov/sleep/about/index.html",
+  "url_requested": "https://www.cdc.gov/sleep/about/index.html",
+  "title": "About Sleep",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-211f45d5",
+  "layer": "guidance",
+  "publisher": "U.S. Food and Drug Administration",
+  "url": "https://www.fda.gov/consumers/womens-health-topics/menopause",
+  "url_requested": "https://www.fda.gov/consumers/womens-health-topics/menopause",
+  "title": "Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-29908bf4",
+  "layer": "guidance",
+  "publisher": "NIH Office of Research on Women's Health",
+  "url": "https://discoverwhr.nih.gov/research/menopause/",
+  "url_requested": "https://discoverwhr.nih.gov/research/menopause",
+  "title": "Menopause and NIH Women's Health Research",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-2b48a6d9",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/ency/article/000894.htm",
+  "url_requested": "https://medlineplus.gov/ency/article/000894.htm",
+  "title": "Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-2cdff8ff",
+  "layer": "guidance",
+  "publisher": "NCCIH (NIH)",
+  "url": "https://www.nccih.nih.gov/health/menopausal-symptoms-in-depth",
+  "url_requested": "https://www.nccih.nih.gov/health/menopausal-symptoms-in-depth",
+  "title": "Menopausal Symptoms: In Depth",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-36411d8d",
+  "layer": "guidance",
+  "publisher": "NHS",
+  "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/things-you-can-do/",
+  "url_requested": "https://www.nhs.uk/conditions/menopause/things-you-can-do/",
+  "title": "Things you can do to help menopause and perimenopause symptoms",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-40e6995d",
+  "layer": "guidance",
+  "publisher": "National Heart, Lung, and Blood Institute (NIH)",
+  "url": "https://www.nhlbi.nih.gov/science/womens-health-initiative-whi",
+  "url_requested": "https://www.nhlbi.nih.gov/science/womens-health-initiative-whi",
+  "title": "Women’s Health Initiative (WHI)",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-44e18633",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/osteoporosis.html",
+  "url_requested": "https://medlineplus.gov/osteoporosis.html",
+  "title": "Osteoporosis",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-4526caf2",
+  "layer": "guidance",
+  "publisher": "NICHD (NIH)",
+  "url": "https://www.nichd.nih.gov/health/topics/menopause/conditioninfo/symptoms",
+  "url_requested": "https://www.nichd.nih.gov/health/topics/menopause/conditioninfo/symptoms",
+  "title": "What are the symptoms of menopause?",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-52702a71",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/insomnia.html",
+  "url_requested": "https://medlineplus.gov/insomnia.html",
+  "title": "Insomnia",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-54e94846",
+  "layer": "guidance",
+  "publisher": "NHS",
+  "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/benefits-and-risks-of-hormone-replacement-therapy-hrt/",
+  "url_requested": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/benefits-and-risks-of-hormone-replacement-therapy-hrt/",
+  "title": "Benefits and risks of hormone replacement therapy (HRT)",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-5fbcb2c3",
+  "layer": "guidance",
+  "publisher": "Better Health Channel (Victoria State Government)",
+  "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menopause",
+  "url_requested": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menopause",
+  "title": "Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-68f6e845",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/menopause-treatment",
+  "url_requested": "https://womenshealth.gov/menopause/menopause-treatment",
+  "title": "Menopause treatment",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-6d985345",
+  "layer": "guidance",
+  "publisher": "NCCIH (NIH)",
+  "url": "https://www.nccih.nih.gov/health/black-cohosh",
+  "url_requested": "https://www.nccih.nih.gov/health/black-cohosh",
+  "title": "Black Cohosh",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-7a5b2203",
+  "layer": "guidance",
+  "publisher": "NCCIH (NIH)",
+  "url": "https://www.nccih.nih.gov/health/soy",
+  "url_requested": "https://www.nccih.nih.gov/health/soy",
+  "title": "Soy",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-7f7e7797",
+  "layer": "guidance",
+  "publisher": "Centers for Disease Control and Prevention",
+  "url": "https://www.cdc.gov/womens-health/features/menopause-womens-health-and-work.html",
+  "url_requested": "https://www.cdc.gov/womens-health/features/menopause-womens-health-and-work.html",
+  "title": "Menopause, Women’s Health, and Work",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-98dbdf08",
+  "layer": "guidance",
+  "publisher": "NICHD (NIH)",
+  "url": "https://www.nichd.nih.gov/health/topics/menopause/more_information/other-faqs",
+  "url_requested": "https://www.nichd.nih.gov/health/topics/menopause/more_information/other-faqs",
+  "title": "Other Menopause FAQs",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-a21c50d3",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+  "url_requested": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+  "title": "Menopause symptoms and relief",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-b8a519ab",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/menopause-basics",
+  "url_requested": "https://womenshealth.gov/menopause/menopause-basics",
+  "title": "Menopause basics",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-bbeab71c",
+  "layer": "guidance",
+  "publisher": "NHS",
+  "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/treatment/",
+  "url_requested": "https://www.nhs.uk/conditions/menopause/treatment/",
+  "title": "Treatment for menopause and perimenopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-bc141720",
+  "layer": "guidance",
+  "publisher": "World Health Organization",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/menopause",
+  "url_requested": "https://www.who.int/news-room/fact-sheets/detail/menopause",
+  "title": "Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-c18363ba",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/ency/patientinstructions/000392.htm",
+  "url_requested": "https://medlineplus.gov/ency/patientinstructions/000392.htm",
+  "title": "Managing menopause at home",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-c6890f3d",
+  "layer": "guidance",
+  "publisher": "Office on Women's Health (HHS)",
+  "url": "https://womenshealth.gov/menopause/early-or-premature-menopause",
+  "url_requested": "https://womenshealth.gov/menopause/early-or-premature-menopause",
+  "title": "Early or premature menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-c6d557a5",
+  "layer": "guidance",
+  "publisher": "The Menopause Society",
+  "url": "https://menopause.org/patient-education/menopause-topics/hot-flashes",
+  "url_requested": "https://menopause.org/patient-education/menopause-topics/hot-flashes",
+  "title": "Hot Flashes",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-cba6d1c4",
+  "layer": "guidance",
+  "publisher": "MedlinePlus (NLM)",
+  "url": "https://medlineplus.gov/menopause.html",
+  "url_requested": "https://medlineplus.gov/menopause.html",
+  "title": "Menopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-d3beaca6",
+  "layer": "guidance",
+  "publisher": "NHS",
+  "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+  "url_requested": "https://www.nhs.uk/conditions/menopause/symptoms/",
+  "title": "Symptoms of menopause and perimenopause",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-d56df439",
+  "layer": "guidance",
+  "publisher": "NHS",
+  "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/",
+  "url_requested": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/",
+  "title": "Hormone replacement therapy (HRT)",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "G-f05309da",
+  "layer": "guidance",
+  "publisher": "MyMenoplan (NIA-funded)",
+  "url": "https://mymenoplan.org/mood-depression-anxiety",
+  "url_requested": "https://mymenoplan.org/mood-depression-anxiety",
+  "title": "Mood, Depression, Anxiety - My Menoplan",
+  "retrieved": "2026-12-07"
+ },
+ {
+  "doc_id": "T-NCT00066573",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Exemestane or Anastrozole in Treating Postmenopausal Women Who Have Undergone Surgery for Primary Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT00066573",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00066573",
+  "phase": "PHASE3",
+  "enrollment": 7576,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "anastrozole",
+   "exemestane"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00090857",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Letrozole in Preventing Breast Cancer in Postmenopausal Women",
+  "url": "https://clinicaltrials.gov/study/NCT00090857",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00090857",
+  "phase": "PHASE2",
+  "enrollment": 49,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "Letrozole",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00112437",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study to Examine the Effects of an Experimental Drug on Postmenopausal Osteoporosis (MK-0822-004)",
+  "url": "https://clinicaltrials.gov/study/NCT00112437",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00112437",
+  "phase": "PHASE2",
+  "enrollment": 399,
+  "conditions": [
+   "Osteoporosis"
+  ],
+  "interventions": [
+   "Odanacatib",
+   "Odanacatib",
+   "Odanacatib",
+   "Odanacatib",
+   "Vitamin D3",
+   "Calcium Carbonate",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00117325",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study Of Adults And Adolescents With Vasomotor Rhinitis",
+  "url": "https://clinicaltrials.gov/study/NCT00117325",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00117325",
+  "phase": "PHASE3",
+  "enrollment": 352,
+  "conditions": [
+   "Rhinitis, Vasomotor"
+  ],
+  "interventions": [
+   "GW685698X"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00129623",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study of Bonviva (Ibandronate) Once Monthly in Post-Menopausal Women With Osteopenia",
+  "url": "https://clinicaltrials.gov/study/NCT00129623",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00129623",
+  "phase": "PHASE4",
+  "enrollment": 160,
+  "conditions": [
+   "Post-Menopausal Osteopenia"
+  ],
+  "interventions": [
+   "Placebo",
+   "ibandronate [Bonviva/Boniva]"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00185458",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Assessment of the Transfer of Using Levonorgestrel Intrauterine System (LNG IUS) as a Contraceptive to Using it as Part of Hormone Replacement Therapy (HRT).",
+  "url": "https://clinicaltrials.gov/study/NCT00185458",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00185458",
+  "phase": "PHASE3",
+  "enrollment": 394,
+  "conditions": [
+   "Menopause"
+  ],
+  "interventions": [
+   "LNG IUS"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00205777",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study Evaluating Bazedoxifene Acetate In Osteoporosis In Postmenopausal Women",
+  "url": "https://clinicaltrials.gov/study/NCT00205777",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00205777",
+  "phase": "PHASE3",
+  "enrollment": 7609,
+  "conditions": [
+   "Osteoporosis"
+  ],
+  "interventions": [
+   "Bazedoxifene Acetate",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00274469",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Clinical Trial to Compare Efficacy and Tolerability of Faslodex With Arimidex in Patients With Advanced Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT00274469",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00274469",
+  "phase": "PHASE2",
+  "enrollment": 205,
+  "conditions": [
+   "Metastatic Breast Cancer"
+  ],
+  "interventions": [
+   "fulvestrant",
+   "anastrozole"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00377819",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study of Transitioning From Alendronate to Denosumab",
+  "url": "https://clinicaltrials.gov/study/NCT00377819",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00377819",
+  "phase": "PHASE3",
+  "enrollment": 504,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "alendronate",
+   "Denosumab (AMG 162)"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00405392",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study To Investigate Patient Preference On Dosing In Ibandronate And Risedronate In Korean Women With Postmenopausal Osteoporosis",
+  "url": "https://clinicaltrials.gov/study/NCT00405392",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00405392",
+  "phase": "PHASE4",
+  "enrollment": 365,
+  "conditions": [
+   "Osteoporosis, Postmenopausal"
+  ],
+  "interventions": [
+   "Ibandronate (SB743830HD)"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00414973",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study for Patients With Osteoporosis",
+  "url": "https://clinicaltrials.gov/study/NCT00414973",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00414973",
+  "phase": "PHASE3",
+  "enrollment": 364,
+  "conditions": [
+   "Osteoporosis"
+  ],
+  "interventions": [
+   "Teriparatide",
+   "Salmon Calcitonin"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00518531",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Denosumab Adherence Preference Satisfaction Study",
+  "url": "https://clinicaltrials.gov/study/NCT00518531",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00518531",
+  "phase": "PHASE3",
+  "enrollment": 250,
+  "conditions": [
+   "Osteoporosis"
+  ],
+  "interventions": [
+   "alendronate",
+   "denosumab"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00535288",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Dose-Finding Safety and Efficacy Trial of Org 50081 (Esmirtazapine) in the Treatment of Vasomotor Symptoms (177001/P06472/MK-8265-013)",
+  "url": "https://clinicaltrials.gov/study/NCT00535288",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00535288",
+  "phase": "PHASE3",
+  "enrollment": 946,
+  "conditions": [
+   "Postmenopausal Symptoms",
+   "Menopause",
+   "Vasomotor Symptoms"
+  ],
+  "interventions": [
+   "Esmirtazapine",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00545051",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study of Once Monthly Bonviva (Ibandronate) in Prevention of Glucocorticoid-Induced Osteoporosis.",
+  "url": "https://clinicaltrials.gov/study/NCT00545051",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00545051",
+  "phase": "PHASE4",
+  "enrollment": 140,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "Placebo",
+   "ibandronate"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00556374",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study to Determine Treatment Effects of Denosumab in Patients With Breast Cancer Receiving Aromatase Inhibitor Therapy",
+  "url": "https://clinicaltrials.gov/study/NCT00556374",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00556374",
+  "phase": "PHASE3",
+  "enrollment": 3420,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "Placebo",
+   "Denosumab",
+   "Non-steroidal aromatase inhibitor therapy",
+   "Zoledronic Acid",
+   "Standard of Care"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00604825",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Treatment Of Hot Flashes/Flushes In Postmenopausal Women (WARM Study)",
+  "url": "https://clinicaltrials.gov/study/NCT00604825",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00604825",
+  "phase": "PHASE2",
+  "enrollment": 356,
+  "conditions": [
+   "Menopausal and Female Climacteric States"
+  ],
+  "interventions": [
+   "Other: Placebo",
+   "GSK232802",
+   "PREMARIN"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00618072",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "EMPOWIR:Enhance the Metabolic Profile of Women With Insulin Resistance",
+  "url": "https://clinicaltrials.gov/study/NCT00618072",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00618072",
+  "phase": "PHASE2",
+  "enrollment": 46,
+  "conditions": [
+   "Hyperinsulinemia",
+   "Insulin Resistance",
+   "Obesity"
+  ],
+  "interventions": [
+   "metformin and rosiglitazone"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00620113",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Efficacy and Safety of Odanacatib (MK-0822) in Participants With Involutional Osteoporosis (MK-0822-022)",
+  "url": "https://clinicaltrials.gov/study/NCT00620113",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00620113",
+  "phase": "PHASE2",
+  "enrollment": 287,
+  "conditions": [
+   "Osteoporosis Postmenopausal"
+  ],
+  "interventions": [
+   "Odanacatib",
+   "Vitamin D3",
+   "Calcium carbonate",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00676663",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study to Evaluate Exemestane With and Without Entinostat (SNDX-275) in Treatment of Postmenopausal Women With Advanced Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT00676663",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00676663",
+  "phase": "PHASE2",
+  "enrollment": 130,
+  "conditions": [
+   "Breast Cancer",
+   "Estrogen Receptor-Positive Breast Cancer",
+   "Breast Cancer, Estrogen Receptor-Positive",
+   "ER+ Breast Cancer"
+  ],
+  "interventions": [
+   "entinostat",
+   "exemestane",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00683800",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study Evaluating The Safety And Efficacy Of Desvenlafaxine Succinate For Vasomotor Symptoms In Menopausal Women",
+  "url": "https://clinicaltrials.gov/study/NCT00683800",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00683800",
+  "phase": "PHASE3",
+  "enrollment": 2186,
+  "conditions": [
+   "Vasomotor Symptoms"
+  ],
+  "interventions": [
+   "desvenlafaxine succinate (DVS) SR",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00708175",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Efficacy of Pioglitazone on Bone Metabolism in Postmenopausal Women With Impaired Fasting Glucose.",
+  "url": "https://clinicaltrials.gov/study/NCT00708175",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00708175",
+  "phase": "PHASE4",
+  "enrollment": 156,
+  "conditions": [
+   "Bone Metabolism"
+  ],
+  "interventions": [
+   "Pioglitazone",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00721409",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study Of Letrozole With Or Without Palbociclib (PD-0332991) For The First-Line Treatment Of Hormone-Receptor Positive Advanced Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT00721409",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00721409",
+  "phase": "PHASE2",
+  "enrollment": 177,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "PD 0332991",
+   "letrozole",
+   "letrozole"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00729651",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Efficacy and Safety Study of Fosamax Plus D in Postmenopausal Women With Osteoporosis (0217A-263)",
+  "url": "https://clinicaltrials.gov/study/NCT00729651",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00729651",
+  "phase": "PHASE4",
+  "enrollment": 343,
+  "conditions": [
+   "Osteoporosis Postmenopausal"
+  ],
+  "interventions": [
+   "alendronate sodium (+) cholecalciferol",
+   "Comparator: Alendronate sodium (Fosamax)",
+   "Comparator: Calcium"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00853996",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Acolbifene in Preventing Cancer in Premenopausal Women at High Risk of Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT00853996",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00853996",
+  "phase": "PHASE2",
+  "enrollment": 25,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "acolbifene hydrochloride"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00863655",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Everolimus in Combination With Exemestane in the Treatment of Postmenopausal Women With Estrogen Receptor Positive Locally Advanced or Metastatic Breast Cancer Who Are Refractory to Letrozole or Anastrozole",
+  "url": "https://clinicaltrials.gov/study/NCT00863655",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00863655",
+  "phase": "PHASE3",
+  "enrollment": 724,
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "interventions": [
+   "Everolimus",
+   "Exemestane",
+   "Everolimus Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00890981",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A High-resolution Peripheral Quantitative Computed Tomography Study in Postmenopausal Women Previously Treated With Denosumab",
+  "url": "https://clinicaltrials.gov/study/NCT00890981",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00890981",
+  "phase": "PHASE3",
+  "enrollment": 79,
+  "conditions": [
+   "Low Bone Mass",
+   "Low Bone Mineral Density",
+   "Osteoporosis",
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "high-resolution peripheral quantitative computed tomography (HR-pQCT)",
+   "Dual energy X-ray absorptiometry (DXA)",
+   "Denosumab",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00894543",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "MsFLASH-01: Escitalopram for Menopausal Symptoms in Midlife Women",
+  "url": "https://clinicaltrials.gov/study/NCT00894543",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00894543",
+  "phase": "NA",
+  "enrollment": 205,
+  "conditions": [
+   "Hot Flashes",
+   "Menopause",
+   "Vasomotor Symptoms"
+  ],
+  "interventions": [
+   "Escitalopram",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00918749",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Delayed Release (DR) Risedronate Compared to Immediate Release (IR) in Postmenopausal Women",
+  "url": "https://clinicaltrials.gov/study/NCT00918749",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00918749",
+  "phase": "PHASE2",
+  "enrollment": 205,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "150 mg",
+   "75 mg",
+   "100 mg"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00927186",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Effects of Teriparatide or Zoledronic Acid Treatment on Bone in Postmenopausal Osteoporotic Women",
+  "url": "https://clinicaltrials.gov/study/NCT00927186",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00927186",
+  "phase": "PHASE4",
+  "enrollment": 69,
+  "conditions": [
+   "Osteoporosis, Post-menopausal"
+  ],
+  "interventions": [
+   "Teriparatide",
+   "Zoledronic Acid"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00956813",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Flaxseed in Treating Postmenopausal Women With Hot Flashes Who Have a History of Breast Cancer or Other Cancer or Who Do Not Wish to Take Estrogen Therapy",
+  "url": "https://clinicaltrials.gov/study/NCT00956813",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00956813",
+  "phase": "PHASE3",
+  "enrollment": 210,
+  "conditions": [
+   "Breast Cancer",
+   "Hot Flashes",
+   "Menopausal Symptoms",
+   "Unspecified Adult Solid Tumor, Protocol Specific"
+  ],
+  "interventions": [
+   "flaxseed",
+   "placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00959764",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study Comparing Oral Calcitonin to Nasal Spray Calcitonin in Postmenopausal Osteoporotic Women",
+  "url": "https://clinicaltrials.gov/study/NCT00959764",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00959764",
+  "phase": "PHASE3",
+  "enrollment": 565,
+  "conditions": [
+   "Osteoporosis, Postmenopausal"
+  ],
+  "interventions": [
+   "Oral Calcitonin Tablets",
+   "Intranasal Calcitonin",
+   "Placebo tablets and placebo intranasal spray"
+  ]
+ },
+ {
+  "doc_id": "T-NCT00996801",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "MK-5442 in the Treatment of Osteoporosis in Postmenopausal Women Previously Treated With an Oral Bisphosphonate (MK-5442-012)",
+  "url": "https://clinicaltrials.gov/study/NCT00996801",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT00996801",
+  "phase": "PHASE2",
+  "enrollment": 526,
+  "conditions": [
+   "Osteoporosis",
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "MK-5442",
+   "Placebo to MK-5442",
+   "Alendronate Sodium",
+   "Vitamin D3",
+   "Calcium carbonate",
+   "Placebo to Alendronate"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01237327",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Multicenter Follow Up Study Of Subjects Who Participated In An Original Protocol Of Exemestane Vs. Megestrol Acetate In Postmenopausal Women With Metastatic Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT01237327",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01237327",
+  "phase": "PHASE3",
+  "enrollment": 84,
+  "conditions": [
+   "Metastatic Breast Cancer"
+  ],
+  "interventions": [
+   "Megestrol acetate",
+   "exemestane (Aromasin)"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01361308",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Efficacy/Safety Study of Brisdelle™ (Formerly Known as Mesafem) in the Treatment of Vasomotor Symptoms (VMS)",
+  "url": "https://clinicaltrials.gov/study/NCT01361308",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01361308",
+  "phase": "PHASE3",
+  "enrollment": 614,
+  "conditions": [
+   "Postmenopausal Symptoms"
+  ],
+  "interventions": [
+   "Brisdelle (paroxetine mesylate)",
+   "Placebo capsules"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01389102",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Estradiol Transdermal Spray in the Treatment of Vasomotor Symptoms",
+  "url": "https://clinicaltrials.gov/study/NCT01389102",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01389102",
+  "phase": "PHASE3",
+  "enrollment": 454,
+  "conditions": [
+   "Hot Flashes"
+  ],
+  "interventions": [
+   "Estradiol transdermal one 90 μL spray",
+   "Estradiol transdermal spray, two 90 μL sprays",
+   "Estradiol transdermal three 90 μL sprays",
+   "Placebo transdermal two 90 μL sprays",
+   "Placebo transdermal three 90 μL sprays",
+   "Placebo transdermal one 90 μL spray"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01418209",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "MsFLASH-03: Comparative Efficacy of Low-Dose Estradiol and Venlafaxine XR for Treatment of Menopausal Symptoms",
+  "url": "https://clinicaltrials.gov/study/NCT01418209",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01418209",
+  "phase": "NA",
+  "enrollment": 339,
+  "conditions": [
+   "Hot Flashes",
+   "Menopause",
+   "Vasomotor Disturbance"
+  ],
+  "interventions": [
+   "Low-dose 17-ß-estradiol with progesterone taper",
+   "Venlafaxine XR",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01588509",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Transition From Alendronate to Romosozumab (AMG 785)",
+  "url": "https://clinicaltrials.gov/study/NCT01588509",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01588509",
+  "phase": "PHASE1",
+  "enrollment": 60,
+  "conditions": [
+   "Osteoporosis"
+  ],
+  "interventions": [
+   "Romosozumab"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01631214",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study to Determine the Efficacy and Safety of Romosozumab in the Treatment of Postmenopausal Women With Osteoporosis",
+  "url": "https://clinicaltrials.gov/study/NCT01631214",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01631214",
+  "phase": "PHASE3",
+  "enrollment": 4093,
+  "conditions": [
+   "Postmenopausal Women With Osteoporosis"
+  ],
+  "interventions": [
+   "Romosozumab",
+   "Alendronate",
+   "Placebo to Romosozumab",
+   "Placebo to Alendronate"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01674621",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Phase 2 Study of BA058 (Abaloparatide) Transdermal Delivery in Postmenopausal Women With Osteoporosis",
+  "url": "https://clinicaltrials.gov/study/NCT01674621",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01674621",
+  "phase": "PHASE2",
+  "enrollment": 250,
+  "conditions": [
+   "Post Menopausal Osteoporosis"
+  ],
+  "interventions": [
+   "Abaloparatide Transdermal (50 mcg)",
+   "Abaloparatide Transdermal (100 mcg)",
+   "Abaloparatide Transdermal (150 mcg)",
+   "Abaloparatide Injection (80 mcg)",
+   "Abaloparatide Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01709110",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "VERtebral Fracture Treatment Comparisons in Osteoporotic Women",
+  "url": "https://clinicaltrials.gov/study/NCT01709110",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01709110",
+  "phase": "PHASE4",
+  "enrollment": 1366,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "Teriparatide",
+   "Risedronate",
+   "Placebo",
+   "Calcium",
+   "Vitamin D"
+  ]
+ },
+ {
+  "doc_id": "T-NCT01797120",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study of Fulvestrant +/- Everolimus in Post-Menopausal, Hormone-Receptor + Metastatic Breast Ca Resistant to AI",
+  "url": "https://clinicaltrials.gov/study/NCT01797120",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT01797120",
+  "phase": "PHASE2",
+  "enrollment": 131,
+  "conditions": [
+   "Metastatic Breast Cancer"
+  ],
+  "interventions": [
+   "Fulvestrant",
+   "Everolimus",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT02069093",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Open-label, Phase II Study of Stomatitis Prevention With a Steroid-based Mouthwash in Post-menopausal Women With Estrogen-receptor-positive (ER+), Human Epidermal Growth Factor Receptor 2 (HER2)- Metastatic or Locally Advanced Breast Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT02069093",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT02069093",
+  "phase": "PHASE2",
+  "enrollment": 92,
+  "conditions": [
+   "Advanced Breast Cancer"
+  ],
+  "interventions": [
+   "Dexamethasone based mouthwash",
+   "Everolimus",
+   "Exemestane"
+  ]
+ },
+ {
+  "doc_id": "T-NCT02157948",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Double-blind Study to Assess the Efficacy and Safety of Denosumab Produced by Two Different Processes in Postmenopausal Women With Osteoporosis",
+  "url": "https://clinicaltrials.gov/study/NCT02157948",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT02157948",
+  "phase": "PHASE3",
+  "enrollment": 394,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "Denosumab (CP2)",
+   "Denosumab (CP4)"
+  ]
+ },
+ {
+  "doc_id": "T-NCT02195986",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Comparison of Estradiol Vaginal Cream to Estrace® Cream in 350 Postmenopausal Females With Atrophic Vaginitis",
+  "url": "https://clinicaltrials.gov/study/NCT02195986",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT02195986",
+  "phase": "PHASE3",
+  "enrollment": 366,
+  "conditions": [
+   "Atrophic Vaginitis"
+  ],
+  "interventions": [
+   "Estradiol Vaginal Cream, 0.01%",
+   "Estrace® 0.01% cream",
+   "Placebo Vaginal Cream"
+  ]
+ },
+ {
+  "doc_id": "T-NCT02657928",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Ribociclib and Letrozole in Treating Patients With Relapsed ER Positive Ovarian, Fallopian Tube, Primary Peritoneal, or Endometrial Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT02657928",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT02657928",
+  "phase": "PHASE2",
+  "enrollment": 40,
+  "conditions": [
+   "Estrogen Receptor Positive",
+   "Postmenopausal",
+   "Recurrent Fallopian Tube Carcinoma",
+   "Recurrent Ovarian Carcinoma",
+   "Recurrent Primary Peritoneal Carcinoma",
+   "Recurrent Uterine Corpus Carcinoma"
+  ],
+  "interventions": [
+   "Laboratory Biomarker Analysis",
+   "Letrozole",
+   "Ribociclib"
+  ]
+ },
+ {
+  "doc_id": "T-NCT03312738",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study of Everolimus Plus Exemestane in Chinese Postmenopausal Women With Estrogen Receptor Positive, Locally Advanced, Recurrent, or Metastatic Breast Cancer After Recurrence or Progression on Non-steroidal Aromatase Inhibitor",
+  "url": "https://clinicaltrials.gov/study/NCT03312738",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT03312738",
+  "phase": "PHASE2",
+  "enrollment": 159,
+  "conditions": [
+   "Advanced Breast Cancer"
+  ],
+  "interventions": [
+   "Everolimus",
+   "Exemestane",
+   "Everolimus Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT03640754",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study of the Safety and Effect of Repeated Administration of G-CSF on Hot Flashes in Postmenopausal Women",
+  "url": "https://clinicaltrials.gov/study/NCT03640754",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT03640754",
+  "phase": "PHASE1",
+  "enrollment": 61,
+  "conditions": [
+   "Postmenopausal Symptoms"
+  ],
+  "interventions": [
+   "G-CSF",
+   "Placebo/Saline"
+  ]
+ },
+ {
+  "doc_id": "T-NCT04003142",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study to Find Out if Fezolinetant Helps Reduce Moderate to Severe Hot Flashes in Women Going Through Menopause - 2",
+  "url": "https://clinicaltrials.gov/study/NCT04003142",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT04003142",
+  "phase": "PHASE3",
+  "enrollment": 501,
+  "conditions": [
+   "Hot Flashes"
+  ],
+  "interventions": [
+   "Fezolinetant",
+   "placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT04003155",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study to Find Out if Fezolinetant Helps Reduce Moderate to Severe Hot Flashes in Women Going Through Menopause",
+  "url": "https://clinicaltrials.gov/study/NCT04003155",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT04003155",
+  "phase": "PHASE3",
+  "enrollment": 527,
+  "conditions": [
+   "Hot Flashes"
+  ],
+  "interventions": [
+   "fezolinetant",
+   "placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT04574999",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Study to Determine Efficacy & Safety of a Low Concentration Estriol (0.005%) in Postmenopausal Vaginal Atrophy.",
+  "url": "https://clinicaltrials.gov/study/NCT04574999",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT04574999",
+  "phase": "PHASE3",
+  "enrollment": 167,
+  "conditions": [
+   "Vaginal Atrophy"
+  ],
+  "interventions": [
+   "Estriol",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT04600336",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Testing the Effects of Oxybutynin for the Treatment of Hot Flashes in Men Receiving Hormone Therapy for Prostate Cancer",
+  "url": "https://clinicaltrials.gov/study/NCT04600336",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT04600336",
+  "phase": "PHASE2",
+  "enrollment": 88,
+  "conditions": [
+   "Prostate Carcinoma"
+  ],
+  "interventions": [
+   "Oxybutynin Chloride",
+   "Placebo Administration",
+   "Quality-of-Life Assessment",
+   "Questionnaire Administration"
+  ]
+ },
+ {
+  "doc_id": "T-NCT05042362",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study to Learn More About How Well Elinzanetant Works and How Safe it is for the Treatment of Vasomotor Symptoms (Hot Flashes) That Are Caused by Hormonal Changes Over 26 Weeks in Women Who Have Been Through the Menopause",
+  "url": "https://clinicaltrials.gov/study/NCT05042362",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT05042362",
+  "phase": "PHASE3",
+  "enrollment": 396,
+  "conditions": [
+   "Vasomotor Symptoms Associated With Menopause",
+   "Hot Flashes"
+  ],
+  "interventions": [
+   "Elinzanetant (BAY3427080)",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT05099159",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "A Study to Learn More About How Well Elinzanetant Works and How Safe it is for the Treatment of Vasomotor Symptoms (Hot Flashes) That Are Caused by Hormonal Changes Over 26 Weeks in Women Who Have Been Through the Menopause (OASIS-2)",
+  "url": "https://clinicaltrials.gov/study/NCT05099159",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT05099159",
+  "phase": "PHASE3",
+  "enrollment": 400,
+  "conditions": [
+   "Vasomotor Symptoms Associated With Menopause",
+   "Hot Flashes"
+  ],
+  "interventions": [
+   "Elinzanetant (BAY3427080)",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT05299983",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "MyMenoPlan: Online Resource for Improving Women's Menopause Knowledge and Informed Decision-making",
+  "url": "https://clinicaltrials.gov/study/NCT05299983",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT05299983",
+  "phase": "NA",
+  "enrollment": 410,
+  "conditions": [
+   "Menopause",
+   "Premenopause",
+   "Postmenopause"
+  ],
+  "interventions": [
+   "MyMenoPlan",
+   "Control"
+  ]
+ },
+ {
+  "doc_id": "T-NCT05593653",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Treating Insomnia and Improving Metabolic Health in Midlife Women With Insomnia",
+  "url": "https://clinicaltrials.gov/study/NCT05593653",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT05593653",
+  "phase": "PHASE4",
+  "enrollment": 31,
+  "conditions": [
+   "Insomnia",
+   "Metabolic Health",
+   "Menopause"
+  ],
+  "interventions": [
+   "Suvorexant",
+   "Placebo"
+  ]
+ },
+ {
+  "doc_id": "T-NCT05853354",
+  "layer": "research",
+  "publisher": "ClinicalTrials.gov",
+  "title": "Comparative Efficacy, Safety, PK, and Immunogenicity Study",
+  "url": "https://clinicaltrials.gov/study/NCT05853354",
+  "retrieved": "2026-12-07",
+  "nct_id": "NCT05853354",
+  "phase": "PHASE3",
+  "enrollment": 530,
+  "conditions": [
+   "Postmenopausal Osteoporosis"
+  ],
+  "interventions": [
+   "LY06006",
+   "EU-Prolia (Prolia)"
+  ]
+ }
+]

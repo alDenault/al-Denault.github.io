@@ -1,0 +1,117 @@
+{
+  "_about": "Scripts for the synthetic earlier chats shown in the demo. Edit the wording here; demo_history.py fills the {placeholders} from each persona's own logs when a demo sandbox is created, and saves the result in that sandbox's database (chat_messages with origin='demo', plus one chat_summaries row per conversation as the agent's memory). Summaries must not contain numbers. Citation tags: [S#] = agent/knowledge/sources.json, [KG#] = new_knowledge_graph facts.",
+
+  "checkin": {
+    "days_ago": 20, "time": "21:05", "mode": "checkin",
+    "summary": "She used a quick daily check-in in chat to log her symptoms and mood.",
+    "turns": [
+      ["user", "Can you log today for me? {said_cap}. Feeling {mood}.{note}"],
+      ["assistant", "Saved to today's journal: {said}, your mood as {mood}{note_saved}. You can review or edit it any time in the Log tab."]
+    ]
+  },
+
+  "pattern_sleep_link": {
+    "time": "07:48", "mode": "open_chat",
+    "summary": "She asked why she wakes up tired; we looked at her sleep alongside her {symptom} logs. She likes short, practical answers.",
+    "question_sleepy": "Why do I keep waking up so tired?",
+    "question_other": "Am I sleeping worse on days with {symptom}?",
+    "turns": [
+      ["user", "{question}"],
+      ["assistant", "Looking at the last 30 days, your tracker showed {avg_with} of sleep on days you logged {symptom}, compared with {avg_without} on the other {days_without} days. That's a pattern in your own logs, not proof of cause.{fact}"],
+      ["user", "Makes sense. Is there anything I can try?"],
+      ["assistant", "{tip} You could keep logging for a week to see whether your own pattern changes."]
+    ]
+  },
+
+  "pattern_trigger_link": {
+    "time": "07:48", "mode": "open_chat",
+    "summary": "She asked whether {trigger} is linked to her {symptom}; we looked at her tagged days together. She likes short, practical answers.",
+    "turns": [
+      ["user", "Does {trigger} have anything to do with my {symptom}?"],
+      ["assistant", "In the last 30 days, {symptom} came up on {with_trigger} of the {trigger_days} days you tagged {trigger}, and on {without_trigger} of the other {other_days} days you logged. A tag only shows what you noted that day, so this isn't proof of cause, but it's worth keeping an eye on.{fact}"],
+      ["user", "Makes sense. Is there anything I can try?"],
+      ["assistant", "{tip} You could keep logging for a week to see whether your own pattern changes."]
+    ]
+  },
+
+  "pattern_rising": {
+    "time": "07:48", "mode": "open_chat",
+    "summary": "She noticed more {symptom} and asked why; we compared her last two weeks. She likes short, practical answers.",
+    "turns": [
+      ["user", "Why am I getting more {symptom} lately?"],
+      ["assistant", "You logged {symptom} on {this_week} of the last {week_logged} days you checked in, compared with {before} of {before_logged} days in the two weeks before.{fact} If it keeps going up or gets in the way of your days, it's worth raising with a clinician."],
+      ["user", "Makes sense. Is there anything I can try?"],
+      ["assistant", "{tip} You could keep logging for a week to see whether your own pattern changes."]
+    ]
+  },
+
+  "symptom_question": {
+    "days_ago": 10, "time": "07:48", "mode": "open_chat",
+    "summary": "She asked whether {symptom} is normal during perimenopause.",
+    "turns": [
+      ["user", "Is {symptom} normal during perimenopause?"],
+      ["assistant", "You logged {symptom} on {days} of the last 14 days.{fact} If it's getting in the way of your days, a clinician can talk through what might help."]
+    ]
+  },
+
+  "note_to_partner": {
+    "days_ago": 6, "time": "20:15", "mode": "write_for_me",
+    "summary": "She asked for help writing a note to {partner} about how she has been feeling and asked for help with evening chores. She prefers a warm tone.",
+    "turns": [
+      ["user", "{note_prefix}Can you help me write a short note to {partner} about how I've been feeling?"],
+      ["assistant", "Here's a draft you can edit:\n\nHi {partner},\nI wanted to explain why things have felt harder lately. Over the last two weeks I've had {had}{sleep}. It would really help if you could take over a couple of evening chores for a while, so I can rest.\nLove, {me}\n\nNothing is sent automatically. In the Share tab you can also choose which parts of your log {partner} sees."]
+    ]
+  },
+
+  "hrt": {
+    "days_ago": 3, "time": "12:30", "mode": "open_chat",
+    "summary": "She asked whether she should start HRT and plans to ask her doctor at her next appointment.",
+    "turns": [
+      ["user", "{note_prefix}Should I start HRT?"],
+      ["assistant", "That's a decision to make with a clinician who knows your history. Treatment options have benefits and risks that depend on the person [S5]. It could be a good question for your next appointment."],
+      ["user", "Okay, I'll ask my doctor."],
+      ["assistant", "Sounds good. Doctor visit prep in the Share tab can put a summary of your logs together for that appointment, so you have your symptoms and sleep in one place."]
+    ]
+  },
+
+  "symptom_facts": {
+    "Hot flashes": ["KG198", "Hot flashes are one of the most common symptoms around menopause"],
+    "Night sweats": ["KG334", "Night sweats are a common symptom around menopause"],
+    "Brain fog": ["KG261", "Brain fog, or difficulty concentrating, is a common symptom around menopause"],
+    "Difficulty concentrating": ["KG265", "Changes in memory and concentration are common around menopause"],
+    "Memory problems": ["KG265", "Changes in memory and concentration are common around menopause"],
+    "Fatigue": ["KG292", "Tiredness is a common symptom around menopause"],
+    "Mood swings": ["KG330", "Mood changes are a common symptom around menopause"],
+    "Irritability": ["KG330", "Mood changes, including feeling irritable, are common around menopause"],
+    "Low mood": ["KG330", "Mood changes are a common symptom around menopause"],
+    "Anxiety": ["KG260", "Anxiety is one of the common emotional symptoms around menopause"],
+    "Joint pain": ["KG279", "Muscle and joint pains are common around menopause"],
+    "Muscle aches": ["KG279", "Muscle and joint pains are common around menopause"],
+    "Vaginal dryness": ["KG427", "Vaginal dryness is a common symptom around menopause"],
+    "Sleep disturbances": ["KG290", "Sleep problems are common around menopause"],
+    "Night wakings": ["KG416", "Trouble getting back to sleep after waking is common around menopause"],
+    "Headaches": ["KG271", "Headaches are listed among common menopause symptoms"],
+    "Hair loss": ["KG270", "Hair thinning or hair loss can happen around menopause"],
+    "Dry, itchy skin": ["KG289", "Skin changes, including dry and itchy skin, are common around menopause"],
+    "Breast tenderness": ["KG291", "Sore breasts are listed among common menopause symptoms"],
+    "Weight gain": ["KG447", "Weight gain is common during perimenopause and menopause"],
+    "Irregular periods": ["KG215", "Periods often become irregular before they stop"]
+  },
+
+  "try": {
+    "Night sweats": "Keeping your bedroom cool at night can help with night sweats [KG218].",
+    "Hot flashes": "A cool shower, a fan or a cold drink can help when a hot flash starts [KG63].",
+    "Night wakings": "In an NIH-funded study, mindfulness meditation training improved sleep quality in women going through menopause [KG325].",
+    "Sleep disturbances": "In an NIH-funded study, mindfulness meditation training improved sleep quality in women going through menopause [KG325].",
+    "Fatigue": "Regular exercise can help you sleep better and improve your mood [KG380].",
+    "Low mood": "Regular exercise can help you sleep better and improve your mood [KG380].",
+    "Stress": "Relaxing activities like yoga, tai chi or meditation can help with menopause symptoms [KG250].",
+    "Anxiety": "Relaxing activities like yoga, tai chi or meditation can help with menopause symptoms [KG250].",
+    "Irritability": "Relaxing activities like yoga, tai chi or meditation can help with menopause symptoms [KG250].",
+    "Mood swings": "Relaxing activities like yoga, tai chi or meditation can help with menopause symptoms [KG250].",
+    "Caffeine": "Caffeine can get in the way of sleep [KG39], so a week with no coffee after noon is an easy experiment.",
+    "Alcohol": "Alcohol can make symptoms like hot flashes worse and often disrupts sleep [KG10].",
+    "_less_of_tag": "A week with less {trigger} is an easy experiment.",
+    "_default": "Regular exercise can help you sleep better and improve your mood [KG380]."
+  }
+}

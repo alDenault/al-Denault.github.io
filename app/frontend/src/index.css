@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --color-plum-950: #2E1027;
+  --color-plum-900: #4A1D3F;
+  --color-plum-800: #5C2450;
+  --color-plum-700: #6E2C5E;
+  --color-plum-600: #874077;
+  --color-plum-500: #A35A92;
+  --color-plum-300: #D7A9C9;
+  --color-blush-50: #FCF7F9;
+  --color-blush-100: #F7EAF0;
+  --color-blush-200: #EFD5E1;
+  --color-blush-300: #E4BBCD;
+  --color-sage-50: #EEF6F3;
+  --color-sage-100: #DCEDE7;
+  --color-sage-500: #4F9483;
+  --color-sage-600: #3D7A6C;
+  --color-sage-700: #2F6155;
+  --color-sand-100: #FBEBD2;
+  --color-sand-300: #F3CF94;
+  --color-sand-600: #B9802A;
+  --color-sand-700: #7F5210;   /* text on sand: 4.5:1 or better */
+  --color-ink: #2A2129;
+  --color-muted: #6B5E68;   /* 4.5:1+ on blush-100 */
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-blush-100 text-ink font-sans antialiased; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+.fade-in { animation: fade .25s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: none } }
+.dot-typing span { animation: blink 1.2s infinite both; }
+.dot-typing span:nth-child(2) { animation-delay: .2s }
+.dot-typing span:nth-child(3) { animation-delay: .4s }
+@keyframes blink { 0%, 80%, 100% { opacity: .25 } 40% { opacity: 1 } }
+
+@media print {
+  body * { visibility: hidden !important; }
+  .print-area, .print-area * { visibility: visible !important; }
+  .print-area { position: absolute; left: 0; top: 0; width: 100%; padding: 24px; background: white; }
+  .no-print { display: none !important; }
+}

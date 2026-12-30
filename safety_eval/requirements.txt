@@ -1,0 +1,5 @@
+pandas
+pytest
+# LIVE mode only:
+openai
+pyspellchecker>=0.8

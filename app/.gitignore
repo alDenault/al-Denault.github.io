@@ -1,0 +1,9 @@
+# demo sandboxes (one SQLite file per browser), rebuilt from the synthetic seed
+backend/sandboxes/
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+# frontend
+frontend/node_modules/
+frontend/dist/

@@ -1,0 +1,5499 @@
+[
+ {
+  "id": "N:7 to 9 year",
+  "name": "7 to 9 years",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:a woman s body slowly produce less of the hormone estrogen and progesterone",
+  "name": "A woman’s body slowly produces less of the hormones, estrogen and progesterone",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "A woman’s body slowly produces less of the hormones, estrogen and progesterone."
+  ]
+ },
+ {
+  "id": "N:abaloparatide transdermal",
+  "name": "Abaloparatide Transdermal",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4087308",
+  "name": "Abdominal Fat",
+  "type": "Risk Factor",
+  "cui": "C4087308",
+  "umls_name": "Abdominal fat apron",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C1879543",
+  "name": "Acolbifene hydrochloride",
+  "type": "Medication",
+  "cui": "C1879543",
+  "umls_name": "Acolbifene Hydrochloride",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "acolbifene hydrochloride"
+  ]
+ },
+ {
+  "id": "N:action at the molecular and cellular level",
+  "name": "Actions at the Molecular and Cellular Level",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0394664",
+  "name": "Acupuncture",
+  "type": "Intervention",
+  "cui": "C0394664",
+  "umls_name": "Acupuncture Therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "acupuncture"
+  ]
+ },
+ {
+  "id": "C4546137",
+  "name": "Acute Insomnia",
+  "type": "Condition",
+  "cui": "C4546137",
+  "umls_name": "Acute insomnia",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:adherence with treatment in the first treatment period",
+  "name": "Adherence With Treatment in the First Treatment Period",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C3495917",
+  "name": "Advanced Breast Cancer",
+  "type": "Condition",
+  "cui": "C3495917",
+  "umls_name": "Advanced breast cancer",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1114365",
+  "name": "Age",
+  "type": "Life Stage",
+  "cui": "C1114365",
+  "umls_name": "Age:Time:Pt:^Patient:Qn",
+  "semantic_types": [
+   "Clinical Attribute"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:ages 45 to 55",
+  "name": "Ages 45 to 55",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0001811",
+  "name": "Aging",
+  "type": "Condition",
+  "cui": "C0001811",
+  "umls_name": "Aging",
+  "semantic_types": [
+   "Organism Function"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:aging and wrinkle",
+  "name": "Aging and wrinkles",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "aging and wrinkles"
+  ]
+ },
+ {
+  "id": "C0001962",
+  "name": "Alcohol",
+  "type": "Supplement",
+  "cui": "C0001962",
+  "umls_name": "ethanol",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0290883",
+  "name": "Anastrozole",
+  "type": "Medication",
+  "cui": "C0290883",
+  "umls_name": "anastrozole",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:another problem",
+  "name": "Another Problem",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0003289",
+  "name": "Antidepressants",
+  "type": "Medication",
+  "cui": "C0003289",
+  "umls_name": "Antidepressive Agents",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Certain Antidepressants",
+   "antidepressants"
+  ]
+ },
+ {
+  "id": "C0860603",
+  "name": "Anxiety",
+  "type": "Symptom",
+  "cui": "C0860603",
+  "umls_name": "Anxiety symptoms",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "anxiety"
+  ]
+ },
+ {
+  "id": "N:attention and memory",
+  "name": "Attention and Memory",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:average daily frequency of moderate severe vasomotor symptom",
+  "name": "Average Daily Frequency of Moderate/Severe Vasomotor Symptoms",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Mean Change in the Number of Moderate to Severe Vasomotor Symptoms Per Day"
+  ]
+ },
+ {
+  "id": "N:mean composite daily severity of hot flash at week 12",
+  "name": "Average Daily Severity of Hot Flushes at Week 12",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Mean Composite Daily Severity of Hot Flashes at Week 12"
+  ]
+ },
+ {
+  "id": "N:average daily severity of hot flush at week 4",
+  "name": "Average Daily Severity of Hot Flushes at Week 4",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Mean Composite Daily Severity of Hot Flashes at Week 4"
+  ]
+ },
+ {
+  "id": "C1571574",
+  "name": "Bazedoxifene Acetate",
+  "type": "Medication",
+  "cui": "C1571574",
+  "umls_name": "bazedoxifene acetate",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:before age 40",
+  "name": "Before age 40",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:biochemical indice of bone formation",
+  "name": "Biochemical Indices of Bone Formation",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Biochemical Indices of Bone Formation (Serum N-Terminal Propeptide of Type 1 Collagen)"
+  ]
+ },
+ {
+  "id": "N:biochemical indice of bone resorption",
+  "name": "Biochemical Indices of Bone Resorption",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Biochemical Indices of Bone Resorption (Serum C-Telopeptides of Type 1 Collagen)",
+   "Biochemical Indices of Bone Resorption (Urinary N-Telopeptides of Type I Collagen)",
+   "Serum C-Telopeptides of Type 1 Collagen"
+  ]
+ },
+ {
+  "id": "N:bioidentical hormone",
+  "name": "Bioidentical Hormones",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0771967",
+  "name": "Black Cohosh",
+  "type": "Supplement",
+  "cui": "C0771967",
+  "umls_name": "black cohosh extract",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Biologically Active Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:black ethnic background",
+  "name": "Black ethnic background",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:bladder issue",
+  "name": "Bladder Issues",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0019080",
+  "name": "Bleeding",
+  "type": "Condition",
+  "cui": "C0019080",
+  "umls_name": "Hemorrhage",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0087086",
+  "name": "Blood Clots",
+  "type": "Condition",
+  "cui": "C0087086",
+  "umls_name": "Thrombus",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "blood clots"
+  ]
+ },
+ {
+  "id": "C1272641",
+  "name": "Blood Pressure",
+  "type": "Outcome",
+  "cui": "C1272641",
+  "umls_name": "Systemic arterial pressure",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0944911",
+  "name": "Body Weight",
+  "type": "Biomarker",
+  "cui": "C0944911",
+  "umls_name": "Body weight:Mass:Pt:^Patient:Qn",
+  "semantic_types": [
+   "Clinical Attribute"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0016658",
+  "name": "Bone Fracture",
+  "type": "Condition",
+  "cui": "C0016658",
+  "umls_name": "Fracture",
+  "semantic_types": [
+   "Injury or Poisoning"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:bone health",
+  "name": "Bone health",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "bone health"
+  ]
+ },
+ {
+  "id": "C0029453",
+  "name": "Bone Loss",
+  "type": "Condition",
+  "cui": "C0029453",
+  "umls_name": "Osteopenia",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Bone Density Loss"
+  ]
+ },
+ {
+  "id": "C0005938",
+  "name": "Bone Mineral Density",
+  "type": "Outcome",
+  "cui": "C0005938",
+  "umls_name": "Bone Density",
+  "semantic_types": [
+   "Clinical Attribute"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Bone Density",
+   "Bone Mineral Density at the Lumbar Spine"
+  ]
+ },
+ {
+  "id": "C3809276",
+  "name": "Bone Thinning",
+  "type": "Condition",
+  "cui": "C3809276",
+  "umls_name": "Thin bones",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "Thinning of Bones"
+  ]
+ },
+ {
+  "id": "C0262950",
+  "name": "Bones",
+  "type": "Condition",
+  "cui": "C0262950",
+  "umls_name": "Skeletal bone",
+  "semantic_types": [
+   "Body Part, Organ, or Organ Component"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "C0015676",
+  "name": "Brain Fog",
+  "type": "Symptom",
+  "cui": "C0015676",
+  "umls_name": "Mental Fatigue",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0678222",
+  "name": "Breast Cancer",
+  "type": "Condition",
+  "cui": "C0678222",
+  "umls_name": "Breast Carcinoma",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "breast cancer"
+  ]
+ },
+ {
+  "id": "N:breast cancer risk",
+  "name": "Breast Cancer Risk",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1142383",
+  "name": "Breast Tension",
+  "type": "Symptom",
+  "cui": "C1142383",
+  "umls_name": "Breast tension",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1623040",
+  "name": "Breastfeeding",
+  "type": "Condition",
+  "cui": "C1623040",
+  "umls_name": "Breastfeeding (mother)",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3651908",
+  "name": "Brisdelle",
+  "type": "Medication",
+  "cui": "C3651908",
+  "umls_name": "Brisdelle",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:burning itching or irritation of the vagina and vulva",
+  "name": "Burning, Itching, or Irritation of the Vagina and Vulva",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0006644",
+  "name": "Caffeine",
+  "type": "Supplement",
+  "cui": "C0006644",
+  "umls_name": "caffeine",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3714611",
+  "name": "Calcium",
+  "type": "Supplement",
+  "cui": "C3714611",
+  "umls_name": "Calcium Drug Class",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:calcium and vitamin d supplement",
+  "name": "Calcium and vitamin D supplements",
+  "type": "Supplement",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:calcium rich food",
+  "name": "Calcium from Food",
+  "type": "Food",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Calcium-rich food"
+  ]
+ },
+ {
+  "id": "C0027651",
+  "name": "Cancer",
+  "type": "Condition",
+  "cui": "C0027651",
+  "umls_name": "Neoplasms",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4759662",
+  "name": "Car Accident",
+  "type": "Outcome",
+  "cui": "C4759662",
+  "umls_name": "Car accident NOS",
+  "semantic_types": [
+   "Injury or Poisoning"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C0007222",
+  "name": "Cardiovascular Disease",
+  "type": "Condition",
+  "cui": "C0007222",
+  "umls_name": "Cardiovascular Diseases",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:cardiovascular health",
+  "name": "Cardiovascular Health",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4324389",
+  "name": "Cardiovascular Risk",
+  "type": "Outcome",
+  "cui": "C4324389",
+  "umls_name": "Cardiovascular Risk",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1266044",
+  "name": "CDC",
+  "type": "Population",
+  "cui": "C1266044",
+  "umls_name": "Collecting Duct Carcinoma of the Kidney",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:change in the percentage of breast epithelial cell expressing ki 67",
+  "name": "Change in the Percentage of Breast Epithelial Cells Expressing Ki-67",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:change in cholesterol level",
+  "name": "Changes in Cholesterol Levels",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:change to your period",
+  "name": "Changes in Periods",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Change to your periods"
+  ]
+ },
+ {
+  "id": "N:change in sex life",
+  "name": "Changes in sex life",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:change in sexual desire",
+  "name": "Changes in Sexual Desire",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:change in sleep need",
+  "name": "Changes in Sleep Needs",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:changing estrogen level",
+  "name": "Changing Estrogen Levels",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0428466",
+  "name": "Cholesterol Levels",
+  "type": "Outcome",
+  "cui": "C0428466",
+  "umls_name": "Cholesterol level test result",
+  "semantic_types": [
+   "Laboratory or Test Result"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0751249",
+  "name": "Chronic Insomnia",
+  "type": "Condition",
+  "cui": "C0751249",
+  "umls_name": "Chronic Insomnia",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0700219",
+  "name": "Cigarette Smoking",
+  "type": "Risk Factor",
+  "cui": "C0700219",
+  "umls_name": "Cigarette smoking behavior",
+  "semantic_types": [
+   "Individual Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0694535",
+  "name": "Cigarette Use",
+  "type": "Lifestyle Factor",
+  "cui": "C0694535",
+  "umls_name": "cigarette use",
+  "semantic_types": [
+   "Individual Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5962315",
+  "name": "Cisgender Women",
+  "type": "Population",
+  "cui": "C5962315",
+  "umls_name": "Cisgender Woman",
+  "semantic_types": [
+   "Population Group"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:clinical benefit rate",
+  "name": "Clinical Benefit Rate",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:rate of first clinical fracture",
+  "name": "Clinical Fracture",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Rate of First Clinical Fracture"
+  ]
+ },
+ {
+  "id": "C0282451",
+  "name": "Clinical Practice Guidelines",
+  "type": "Condition",
+  "cui": "C0282451",
+  "umls_name": "Clinical Practice Guideline",
+  "semantic_types": [
+   "Intellectual Product"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "C0233415",
+  "name": "Cognitive Function",
+  "type": "Condition",
+  "cui": "C0233415",
+  "umls_name": "Cognitive function: distractibility",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C0009244",
+  "name": "Cognitive-Behavioral Therapy",
+  "type": "Treatment",
+  "cui": "C0009244",
+  "umls_name": "Cognitive Therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Cognitive Behavioral Therapy",
+   "Cognitive behavioural therapy"
+  ]
+ },
+ {
+  "id": "C0459798",
+  "name": "Cold drink",
+  "type": "Food",
+  "cui": "C0459798",
+  "umls_name": "Cold drink",
+  "semantic_types": [
+   "Food"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5848476",
+  "name": "Colorectal cancer",
+  "type": "Condition",
+  "cui": "C5848476",
+  "umls_name": "Malignant neoplasm of cecum and/or colon and/or rectum (disorder)",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "colorectal cancer"
+  ]
+ },
+ {
+  "id": "N:consumption of soy isoflavone",
+  "name": "Consumption of Soy Isoflavones",
+  "type": "Food",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:continuous combined hrt",
+  "name": "Continuous Combined HRT",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:cool shower",
+  "name": "Cool shower",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1956346",
+  "name": "Coronary Heart Disease",
+  "type": "Condition",
+  "cui": "C1956346",
+  "umls_name": "Coronary Artery Disease",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0870373",
+  "name": "Credibility",
+  "type": "Outcome",
+  "cui": "C0870373",
+  "umls_name": "credibility",
+  "semantic_types": [
+   "Qualitative Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:custom mixed bioidentical hormone",
+  "name": "Custom-mixed bioidentical hormones",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Custom-mixed Bioidentical Hormones",
+   "custom-mixed bioidentical hormones"
+  ]
+ },
+ {
+  "id": "N:daily hot flash bother",
+  "name": "Daily Hot Flash Bother",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:daily interference",
+  "name": "Daily Interference",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:daily reflective total nasal symptom score",
+  "name": "Daily Reflective Total Nasal Symptom Score",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2219848",
+  "name": "Daytime Sleepiness",
+  "type": "Symptom",
+  "cui": "C2219848",
+  "umls_name": "Daytime Somnolence",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:decline in circulating blood oestrogen level",
+  "name": "Decline in circulating blood oestrogen levels",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:decline in memory and concentration",
+  "name": "Decline in Memory and Concentration",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:decrease in estrogen and progesterone",
+  "name": "Decrease in Estrogen and Progesterone",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1291748",
+  "name": "Decreased Estrogen Level",
+  "type": "Biomarker",
+  "cui": "C1291748",
+  "umls_name": "Decreased estrogen level",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2062903",
+  "name": "Dehydration",
+  "type": "Condition",
+  "cui": "C2062903",
+  "umls_name": "dehydration (Na, H2O)",
+  "semantic_types": [
+   "Injury or Poisoning"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:delayed release risedronate",
+  "name": "Delayed Release Risedronate",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0497327",
+  "name": "Dementia",
+  "type": "Condition",
+  "cui": "C0497327",
+  "umls_name": "Dementia",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "dementia"
+  ]
+ },
+ {
+  "id": "C1690432",
+  "name": "Denosumab",
+  "type": "Medication",
+  "cui": "C1690432",
+  "umls_name": "denosumab",
+  "semantic_types": [
+   "Amino Acid, Peptide, or Protein",
+   "Pharmacologic Substance",
+   "Immunologic Factor"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "CP4",
+   "Denosumab (CP4)"
+  ]
+ },
+ {
+  "id": "C0344315",
+  "name": "Depression",
+  "type": "Condition",
+  "cui": "C0344315",
+  "umls_name": "Depressed mood",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Depressed Mood",
+   "low mood"
+  ]
+ },
+ {
+  "id": "C0086132",
+  "name": "Depressive Symptoms",
+  "type": "Symptom",
+  "cui": "C0086132",
+  "umls_name": "Depressive Symptoms",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1742884",
+  "name": "Desvenlafaxine Succinate",
+  "type": "Medication",
+  "cui": "C1742884",
+  "umls_name": "desvenlafaxine succinate",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:dexamethasone based mouthwash",
+  "name": "Dexamethasone based mouthwash",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0011185",
+  "name": "DHEA",
+  "type": "Supplement",
+  "cui": "C0011185",
+  "umls_name": "prasterone",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0011847",
+  "name": "Diabetes",
+  "type": "Condition",
+  "cui": "C0011847",
+  "umls_name": "Diabetes",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3668949",
+  "name": "Diet",
+  "type": "Lifestyle Factor",
+  "cui": "C3668949",
+  "umls_name": "Diet (animal life circumstance)",
+  "semantic_types": [
+   "Food"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3671772",
+  "name": "Diet Changes",
+  "type": "Lifestyle Factor",
+  "cui": "C3671772",
+  "umls_name": "Change in diet",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C0242295",
+  "name": "Dietary supplements",
+  "type": "Supplement",
+  "cui": "C0242295",
+  "umls_name": "Dietary Supplements",
+  "semantic_types": [
+   "Food"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:diet high in soy",
+  "name": "Diets High in Soy",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0278210",
+  "name": "Difficulty Focusing",
+  "type": "Symptom",
+  "cui": "C0278210",
+  "umls_name": "Problem of visual accommodation",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2364135",
+  "name": "Discomfort",
+  "type": "Symptom",
+  "cui": "C2364135",
+  "umls_name": "Discomfort",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0012634",
+  "name": "Disease",
+  "type": "Condition",
+  "cui": "C0012634",
+  "umls_name": "Disease",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:distal forearm bone mineral density",
+  "name": "Distal Forearm Bone Mineral Density",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1879704",
+  "name": "Dong Quai",
+  "type": "Supplement",
+  "cui": "C1879704",
+  "umls_name": "Angelica sinensis root extract",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0279354",
+  "name": "DVS",
+  "type": "Medication",
+  "cui": "C0279354",
+  "umls_name": "dianhydrogalactitol/etoposide",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C1384606",
+  "name": "Dyspareunia",
+  "type": "Symptom",
+  "cui": "C1384606",
+  "umls_name": "Dyspareunia",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4303540",
+  "name": "Early Menopause",
+  "type": "Condition",
+  "cui": "C4303540",
+  "umls_name": "Premature ovarian insufficiency",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Premature Menopause"
+  ]
+ },
+ {
+  "id": "N:eating well",
+  "name": "Eating well",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0013604",
+  "name": "Edema",
+  "type": "Symptom",
+  "cui": "C0013604",
+  "umls_name": "Edema",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5420949",
+  "name": "Elinzanetant",
+  "type": "Medication",
+  "cui": "C5420949",
+  "umls_name": "elinzanetant",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0679112",
+  "name": "Embarrassment",
+  "type": "Symptom",
+  "cui": "C0679112",
+  "umls_name": "Embarrassment",
+  "semantic_types": [
+   "Mental Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:end of monthly menstruation",
+  "name": "End of monthly menstruation",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0476089",
+  "name": "Endometrial Cancer",
+  "type": "Condition",
+  "cui": "C0476089",
+  "umls_name": "Endometrial Carcinoma",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:energy based vaginal treatment",
+  "name": "Energy-based Vaginal Treatments",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2743752",
+  "name": "Entinostat",
+  "type": "Medication",
+  "cui": "C2743752",
+  "umls_name": "entinostat",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1099456",
+  "name": "Escitalopram",
+  "type": "Medication",
+  "cui": "C1099456",
+  "umls_name": "escitalopram",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2700014",
+  "name": "Esmirtazapine",
+  "type": "Medication",
+  "cui": "C2700014",
+  "umls_name": "Esmirtazapine",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1252951",
+  "name": "Estrace® Cream",
+  "type": "Medication",
+  "cui": "C1252951",
+  "umls_name": "estradiol Vaginal Cream",
+  "semantic_types": [
+   "Clinical Drug"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Estradiol Vaginal Cream"
+  ]
+ },
+ {
+  "id": "N:estradiol transdermal spray",
+  "name": "Estradiol Transdermal Spray",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0014927",
+  "name": "Estriol",
+  "type": "Medication",
+  "cui": "C0014927",
+  "umls_name": "estriol",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0202006",
+  "name": "Estrogen",
+  "type": "Biomarker",
+  "cui": "C0202006",
+  "umls_name": "Estrogen measurement",
+  "semantic_types": [
+   "Laboratory Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:estrogen loss",
+  "name": "Estrogen Loss",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0279494",
+  "name": "Estrogen Only Therapy",
+  "type": "Medication",
+  "cui": "C0279494",
+  "umls_name": "Estrogen Therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Estrogen Therapy"
+  ]
+ },
+ {
+  "id": "N:estrogen progestogen therapy",
+  "name": "Estrogen Progestogen Therapy",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:estrogen receptor positive ovarian cancer",
+  "name": "Estrogen Receptor Positive Ovarian Cancer",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:estrogen with or without progestogen",
+  "name": "Estrogen with or without Progestogen",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Estrogen with or without progestogen"
+  ]
+ },
+ {
+  "id": "N:eu prolia",
+  "name": "EU-Prolia",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0700602",
+  "name": "Evening Primrose Oil",
+  "type": "Supplement",
+  "cui": "C0700602",
+  "umls_name": "evening primrose oil",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4551700",
+  "name": "Event-free Survival",
+  "type": "Outcome",
+  "cui": "C4551700",
+  "umls_name": "Event-Free Survival",
+  "semantic_types": [
+   "Quantitative Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0541315",
+  "name": "Everolimus",
+  "type": "Medication",
+  "cui": "C0541315",
+  "umls_name": "everolimus",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:everyday life",
+  "name": "Everyday Life",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0851344",
+  "name": "Exemestane",
+  "type": "Medication",
+  "cui": "C0851344",
+  "umls_name": "exemestane",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1522704",
+  "name": "Exercise",
+  "type": "Lifestyle Factor",
+  "cui": "C1522704",
+  "umls_name": "Exercise Pain Management",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0015259",
+  "name": "Exercising",
+  "type": "Lifestyle Factor",
+  "cui": "C0015259",
+  "umls_name": "Exercise",
+  "semantic_types": [
+   "Daily or Recreational Activity"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0150223",
+  "name": "Fall Prevention",
+  "type": "Intervention",
+  "cui": "C0150223",
+  "umls_name": "Fall prevention",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0455429",
+  "name": "Family History of Early Menopause",
+  "type": "Risk Factor",
+  "cui": "C0455429",
+  "umls_name": "FH: Early menopause",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:fasting insulin",
+  "name": "Fasting Insulin",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:femoral neck bone mineral density",
+  "name": "Femoral Neck Bone Mineral Density",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Femoral Neck Density"
+  ]
+ },
+ {
+  "id": "N:few month",
+  "name": "Few Months",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4547455",
+  "name": "Fezolinetant",
+  "type": "Medication",
+  "cui": "C4547455",
+  "umls_name": "fezolinetant",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:final period",
+  "name": "Final Period",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5444737",
+  "name": "Flaxseed",
+  "type": "Medication",
+  "cui": "C5444737",
+  "umls_name": "Flaxseed antigen",
+  "semantic_types": [
+   "Immunologic Factor"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0754280",
+  "name": "Flibanserin",
+  "type": "Medication",
+  "cui": "C0754280",
+  "umls_name": "flibanserin",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0542476",
+  "name": "Forgetfulness",
+  "type": "Symptom",
+  "cui": "C0542476",
+  "umls_name": "Forgetful",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1655122",
+  "name": "Fosamax Plus D",
+  "type": "Medication",
+  "cui": "C1655122",
+  "umls_name": "Fosamax Plus D",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4554413",
+  "name": "Fractures",
+  "type": "Outcome",
+  "cui": "C4554413",
+  "umls_name": "Fractured",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:frequency of hot flash",
+  "name": "Frequency of Hot Flashes",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:frequency of moderate to severe hot flash",
+  "name": "Frequency of Moderate to Severe Hot Flashes",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:frequency of vasomotor symptom",
+  "name": "Frequency of Vasomotor Symptoms",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0935916",
+  "name": "Fulvestrant",
+  "type": "Medication",
+  "cui": "C0935916",
+  "umls_name": "fulvestrant",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "fulvestrant"
+  ]
+ },
+ {
+  "id": "C5441740",
+  "name": "G-CSF",
+  "type": "Medication",
+  "cui": "C5441740",
+  "umls_name": "CSF3 protein, human",
+  "semantic_types": [
+   "Amino Acid, Peptide, or Protein",
+   "Immunologic Factor"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0060926",
+  "name": "Gabapentin",
+  "type": "Medication",
+  "cui": "C0060926",
+  "umls_name": "gabapentin",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0016977",
+  "name": "Gall Bladder Disease",
+  "type": "Condition",
+  "cui": "C0016977",
+  "umls_name": "Gall Bladder Diseases",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Gallbladder Disease"
+  ]
+ },
+ {
+  "id": "N:genital and urinary symptom",
+  "name": "Genital and Urinary Symptoms",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5192371",
+  "name": "Genitourinary syndrome of menopause",
+  "type": "Condition",
+  "cui": "C5192371",
+  "umls_name": "Genitourinary syndrome of menopause",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Genitourinary Syndrome of Menopause"
+  ]
+ },
+ {
+  "id": "C0086767",
+  "name": "Ginseng",
+  "type": "Supplement",
+  "cui": "C0086767",
+  "umls_name": "Genus Panax",
+  "semantic_types": [
+   "Plant"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:good safety record",
+  "name": "Good safety records",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "good safety records"
+  ]
+ },
+ {
+  "id": "C0018104",
+  "name": "Governments",
+  "type": "Population",
+  "cui": "C0018104",
+  "umls_name": "Government",
+  "semantic_types": [
+   "Organization"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "C0277961",
+  "name": "Greasy Hair",
+  "type": "Symptom",
+  "cui": "C0277961",
+  "umls_name": "Greasy hair",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5432280",
+  "name": "Gsk232802",
+  "type": "Medication",
+  "cui": "C5432280",
+  "umls_name": "GSK232802",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "GSK232802"
+  ]
+ },
+ {
+  "id": "N:gw685698x",
+  "name": "Gw685698X",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "GW685698X"
+  ]
+ },
+ {
+  "id": "C0002170",
+  "name": "Hair Loss",
+  "type": "Symptom",
+  "cui": "C0002170",
+  "umls_name": "Alopecia",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0020678",
+  "name": "Hair Thinning",
+  "type": "Symptom",
+  "cui": "C0020678",
+  "umls_name": "Hypotrichosis",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:hazard rate",
+  "name": "Hazard Rate",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0018681",
+  "name": "Headaches",
+  "type": "Symptom",
+  "cui": "C0018681",
+  "umls_name": "Headache",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Headache"
+  ]
+ },
+ {
+  "id": "C0025353",
+  "name": "Health",
+  "type": "Outcome",
+  "cui": "C0025353",
+  "umls_name": "mental health",
+  "semantic_types": [
+   "Mental Process"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "N:health and emotional well being",
+  "name": "Health and Emotional Well-being",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0018724",
+  "name": "Health Care Provider",
+  "type": "Population",
+  "cui": "C0018724",
+  "umls_name": "Health Personnel",
+  "semantic_types": [
+   "Professional or Occupational Group"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:health during menopause",
+  "name": "Health During Menopause",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:health policy for menopause related service",
+  "name": "Health Policies for Menopause-Related Services",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:health risk associated with premature menopause",
+  "name": "Health Risks Associated with Premature Menopause",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2963171",
+  "name": "Healthy Ageing",
+  "type": "Outcome",
+  "cui": "C2963171",
+  "umls_name": "Healthy Aging",
+  "semantic_types": [
+   "Group Attribute"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:healthy bone",
+  "name": "Healthy Bones",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0452415",
+  "name": "Healthy Diet",
+  "type": "Lifestyle Factor",
+  "cui": "C0452415",
+  "umls_name": "Diet, Healthy",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Healthy, Balanced Diet"
+  ]
+ },
+ {
+  "id": "C0027051",
+  "name": "Heart Attack",
+  "type": "Condition",
+  "cui": "C0027051",
+  "umls_name": "Myocardial Infarction",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Heart Attacks"
+  ]
+ },
+ {
+  "id": "C0018799",
+  "name": "Heart Disease",
+  "type": "Condition",
+  "cui": "C0018799",
+  "umls_name": "Heart Diseases",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "heart disease"
+  ]
+ },
+ {
+  "id": "C0025323",
+  "name": "Heavy Periods",
+  "type": "Symptom",
+  "cui": "C0025323",
+  "umls_name": "Menorrhagia",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1504473",
+  "name": "Herbal remedies",
+  "type": "Supplement",
+  "cui": "C1504473",
+  "umls_name": "Herbal Supplements",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": [
+   "Herbal Supplements",
+   "herbal remedies"
+  ]
+ },
+ {
+  "id": "C0020538",
+  "name": "High Blood Pressure",
+  "type": "Condition",
+  "cui": "C0020538",
+  "umls_name": "Hypertensive disease",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1522133",
+  "name": "High Cholesterol",
+  "type": "Condition",
+  "cui": "C1522133",
+  "umls_name": "Hypercholesterolemia result",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:higher dietary intake of soy",
+  "name": "Higher Dietary Intakes of Soy",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:higher risk of other health condition",
+  "name": "Higher Risk of Other Health Conditions",
+  "type": "Risk Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0019557",
+  "name": "Hip fractures",
+  "type": "Condition",
+  "cui": "C0019557",
+  "umls_name": "Hip Fractures",
+  "semantic_types": [
+   "Injury or Poisoning"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "hip fractures"
+  ]
+ },
+ {
+  "id": "C0455503",
+  "name": "History of Depression",
+  "type": "Risk Factor",
+  "cui": "C0455503",
+  "umls_name": "H/O: depression",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:hiv transmission",
+  "name": "HIV Transmission",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "HIV transmission"
+  ]
+ },
+ {
+  "id": "N:homa ir",
+  "name": "Homa-Ir",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "HOMA-IR"
+  ]
+ },
+ {
+  "id": "C1134488",
+  "name": "Hormonal Changes",
+  "type": "Risk Factor",
+  "cui": "C1134488",
+  "umls_name": "Hormonal Change",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:hormonal intervention",
+  "name": "Hormonal Interventions",
+  "type": "Treatment",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:hormonal treatment",
+  "name": "Hormonal treatment",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:hormone fluctuation",
+  "name": "Hormone Fluctuations",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0282402",
+  "name": "Hormone Replacement Therapy",
+  "type": "Medication",
+  "cui": "C0282402",
+  "umls_name": "Hormone replacement therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "HRT",
+   "Menopausal Hormone Therapy",
+   "hormone replacement therapy"
+  ]
+ },
+ {
+  "id": "C0279025",
+  "name": "Hormone Therapy",
+  "type": "Medication",
+  "cui": "C0279025",
+  "umls_name": "Hormone Therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Hormone therapy",
+   "hormone therapy"
+  ]
+ },
+ {
+  "id": "C0600142",
+  "name": "Hot Flashes",
+  "type": "Symptom",
+  "cui": "C0600142",
+  "umls_name": "Hot flushes",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Menopausal Hot Flashes",
+   "hot flashes",
+   "hot flushes",
+   "menopausal hot flashes"
+  ]
+ },
+ {
+  "id": "N:hrt patch spray and gels",
+  "name": "HRT Patches, Sprays and Gels",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:hrt tablet",
+  "name": "HRT Tablets",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0020587",
+  "name": "Hypnotherapy",
+  "type": "Treatment",
+  "cui": "C0020587",
+  "umls_name": "Hypnotherapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0379199",
+  "name": "Ibandronate",
+  "type": "Medication",
+  "cui": "C0379199",
+  "umls_name": "ibandronate",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:improving sleep in women with menopause symptom",
+  "name": "Improving Sleep in Women with Menopause Symptoms",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:inclusion of diagnosis treatment and counselling related to management of menopausal symptom",
+  "name": "Inclusion of Diagnosis, Treatment and Counselling Related to Management of Menopausal Symptoms",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:inclusion of training on menopause and treatment option in pre service curricula for health worker",
+  "name": "Inclusion of Training on Menopause and Treatment Options in Pre-Service Curricula for Health Workers",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:inconsistent effect",
+  "name": "Inconsistent Effects",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:increasing understanding of menopause",
+  "name": "Increasing Understanding of Menopause",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4727713",
+  "name": "Induced Menopause",
+  "type": "Condition",
+  "cui": "C4727713",
+  "umls_name": "Chemically-Induced Menopause",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C0917801",
+  "name": "Insomnia",
+  "type": "Condition",
+  "cui": "C0917801",
+  "umls_name": "Sleeplessness",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:insomnia severity",
+  "name": "Insomnia Severity",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5700142",
+  "name": "Irregular Periods",
+  "type": "Symptom",
+  "cui": "C5700142",
+  "umls_name": "irregular menstruation (diagnosis)",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Irregular Menstrual Cycle",
+   "Irregular or heavier periods"
+  ]
+ },
+ {
+  "id": "C2700617",
+  "name": "Irritability",
+  "type": "Symptom",
+  "cui": "C2700617",
+  "umls_name": "Irritability - emotion",
+  "semantic_types": [
+   "Mental Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0521083",
+  "name": "Kava",
+  "type": "Supplement",
+  "cui": "C0521083",
+  "umls_name": "Kava",
+  "semantic_types": [
+   "Plant"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:keeping your bedroom cool",
+  "name": "Keeping your bedroom cool",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0262718",
+  "name": "Kegel Exercises",
+  "type": "Intervention",
+  "cui": "C0262718",
+  "umls_name": "Pelvic floor exercises",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:lack of estrogen",
+  "name": "Lack of Estrogen",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0246421",
+  "name": "Letrozole",
+  "type": "Medication",
+  "cui": "C0246421",
+  "umls_name": "letrozole",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4293596",
+  "name": "Levonorgestrel Intrauterine System",
+  "type": "Medication",
+  "cui": "C4293596",
+  "umls_name": "levonorgestrel Intrauterine System",
+  "semantic_types": [
+   "Clinical Drug"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0680083",
+  "name": "Life Stages",
+  "type": "Life Stage",
+  "cui": "C0680083",
+  "umls_name": "Life Stage",
+  "semantic_types": [
+   "Temporal Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1510619",
+  "name": "Life Transition",
+  "type": "Condition",
+  "cui": "C1510619",
+  "umls_name": "Life transition",
+  "semantic_types": [
+   "Temporal Concept"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "C0870811",
+  "name": "Lifestyle Changes",
+  "type": "Intervention",
+  "cui": "C0870811",
+  "umls_name": "Lifestyle changes",
+  "semantic_types": [
+   "Social Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5392918",
+  "name": "Lifestyle Factors",
+  "type": "Lifestyle Factor",
+  "cui": "C5392918",
+  "umls_name": "Lifestyle Factors",
+  "semantic_types": [
+   "Social Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4718216",
+  "name": "Limiting Alcohol",
+  "type": "Lifestyle Factor",
+  "cui": "C4718216",
+  "umls_name": "Limits alcohol use",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C0151763",
+  "name": "Liver Damage",
+  "type": "Condition",
+  "cui": "C0151763",
+  "umls_name": "Liver damage",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:long term heavy alcohol use",
+  "name": "Long-term Heavy Alcohol Use",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:long term national health study",
+  "name": "Long-term national health study",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "long-term national health study"
+  ]
+ },
+ {
+  "id": "N:long term use of certain medicine",
+  "name": "Long-term Use of Certain Medicines",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:looking after your mental wellbeing",
+  "name": "Looking after your mental wellbeing",
+  "type": "Lifestyle Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:loss of bone density",
+  "name": "Loss of Bone Density",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:loss of estrogen",
+  "name": "Loss of Estrogen",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:loss of ovarian follicular function",
+  "name": "Loss of ovarian follicular function",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Loss of Ovarian Follicular Function"
+  ]
+ },
+ {
+  "id": "N:low dose transdermal or vaginal ept",
+  "name": "Low Dose Transdermal or Vaginal EPT",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4478566",
+  "name": "Low Estrogen Levels",
+  "type": "Condition",
+  "cui": "C4478566",
+  "umls_name": "Low estrogen levels",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "Lower Levels of Estrogen"
+  ]
+ },
+ {
+  "id": "C0011124",
+  "name": "Low libido",
+  "type": "Symptom",
+  "cui": "C0011124",
+  "umls_name": "Decreased Libido",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "low libido"
+  ]
+ },
+ {
+  "id": "N:low sexual desire",
+  "name": "Low sexual desire",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:low dose estradiol",
+  "name": "Low-Dose Estradiol",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0242970",
+  "name": "Low-fat diet",
+  "type": "Lifestyle Factor",
+  "cui": "C0242970",
+  "umls_name": "Fat-Restricted Diet",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0239302",
+  "name": "Lower estrogen",
+  "type": "Biomarker",
+  "cui": "C0239302",
+  "umls_name": "Oestrogen low",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:lower risk of breast cancer",
+  "name": "Lower Risk of Breast Cancer",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:lower risk of type 2 diabete",
+  "name": "Lower Risk of Type 2 Diabetes",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:lumbar density",
+  "name": "Lumbar Density",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:lumbar spine bone mineral density",
+  "name": "Lumbar Spine Bone Mineral Density",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Lumbar Spine Areal Bone Mineral Density"
+  ]
+ },
+ {
+  "id": "N:ly06006",
+  "name": "Ly06006",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "LY06006"
+  ]
+ },
+ {
+  "id": "C1269683",
+  "name": "Major Depression",
+  "type": "Condition",
+  "cui": "C1269683",
+  "umls_name": "Major Depressive Disorder",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:maturation value",
+  "name": "Maturation Value",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:mean frequency of moderate and severe hot flash at week 12",
+  "name": "Mean Frequency of Moderate and Severe Hot Flashes at Week 12",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Average Daily Number of Moderate to Severe Hot Flushes at Week 12"
+  ]
+ },
+ {
+  "id": "N:mean frequency of moderate and severe hot flash at week 4",
+  "name": "Mean Frequency of Moderate and Severe Hot Flashes at Week 4",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Average Daily Number of Moderate to Severe Hot Flushes at Week 4"
+  ]
+ },
+ {
+  "id": "N:mean frequency of moderate to severe vasomotor symptom",
+  "name": "Mean Frequency of Moderate to Severe Vasomotor Symptoms",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:mean lumbar spine bone mineral density",
+  "name": "Mean Lumbar Spine Bone Mineral Density",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:mean percent change of serum c terminal telopeptide",
+  "name": "Mean Percent Change of Serum C-terminal Telopeptide",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:mean severity of moderate to severe vasomotor symptom",
+  "name": "Mean Severity of Moderate to Severe Vasomotor Symptoms",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:mean total hip bone mineral density",
+  "name": "Mean Total Hip Bone Mineral Density",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0013227",
+  "name": "Medicine",
+  "type": "Medication",
+  "cui": "C0013227",
+  "umls_name": "Pharmaceutical Preparations",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Medicines"
+  ]
+ },
+ {
+  "id": "N:medicine that slow down bone loss",
+  "name": "Medicines that slow down bone loss",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0814263",
+  "name": "Meditation",
+  "type": "Intervention",
+  "cui": "C0814263",
+  "umls_name": "Meditation Therapy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0233794",
+  "name": "Memory Problems",
+  "type": "Symptom",
+  "cui": "C0233794",
+  "umls_name": "Memory impairment",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:menopausal transition",
+  "name": "Menopausal Transition",
+  "type": "Life Stage",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0567312",
+  "name": "Menopause",
+  "type": "Life Stage",
+  "cui": "C0567312",
+  "umls_name": "Menopause present (finding)",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "menopause"
+  ]
+ },
+ {
+  "id": "N:menopause specific quality of life",
+  "name": "Menopause Specific Quality of Life",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0236075",
+  "name": "Menopause Symptoms",
+  "type": "Symptom",
+  "cui": "C0236075",
+  "umls_name": "Menopausal symptom",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Menopausal Symptoms",
+   "Menopause symptoms",
+   "menopause symptoms"
+  ]
+ },
+ {
+  "id": "C0013390",
+  "name": "Menstrual Cramps",
+  "type": "Symptom",
+  "cui": "C0013390",
+  "umls_name": "Dysmenorrhea",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:change in menstrual cycle",
+  "name": "Menstrual Cycle Changes",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Changes in Menstrual Cycle"
+  ]
+ },
+ {
+  "id": "N:metabolic benefit",
+  "name": "Metabolic Benefits",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0025598",
+  "name": "Metformin",
+  "type": "Medication",
+  "cui": "C0025598",
+  "umls_name": "metformin",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "metformin"
+  ]
+ },
+ {
+  "id": "N:mid to late 40s",
+  "name": "Mid to Late 40s",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5891058",
+  "name": "Mindfulness Meditation",
+  "type": "Treatment",
+  "cui": "C5891058",
+  "umls_name": "Mindfulness Meditation",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2985553",
+  "name": "Mindfulness-Based Stress Reduction",
+  "type": "Treatment",
+  "cui": "C2985553",
+  "umls_name": "Mindfulness Relaxation",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:mineralizing surface bone surface in the cancellous compartment of iliac crest bone biopsy at 6 month",
+  "name": "Mineralizing Surface/Bone Surface in the Cancellous Compartment of Iliac Crest Bone Biopsies at 6 Months",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C3253393",
+  "name": "Mk-5442",
+  "type": "Medication",
+  "cui": "C3253393",
+  "umls_name": "MK 5442",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "MK-5442"
+  ]
+ },
+ {
+  "id": "N:moderate to severe hot flash",
+  "name": "Moderate and Severe Hot Flushes",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Moderate to Severe Hot Flashes"
+  ]
+ },
+ {
+  "id": "N:moderate to severe symptom",
+  "name": "Moderate to severe symptoms",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "moderate to severe symptoms"
+  ]
+ },
+ {
+  "id": "N:moderate to severe vasomotor symptom",
+  "name": "Moderate to Severe Vasomotor Symptoms",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:modest benefit to preserve bone mass",
+  "name": "Modest benefit to preserve bone mass",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "modest benefit to preserve bone mass"
+  ]
+ },
+ {
+  "id": "C3848663",
+  "name": "Moisturizers",
+  "type": "Supplement",
+  "cui": "C3848663",
+  "umls_name": "MOISTURIZER",
+  "semantic_types": [
+   "Biomedical or Dental Material"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "C5444612",
+  "name": "Mood",
+  "type": "Outcome",
+  "cui": "C5444612",
+  "umls_name": "mood (physical finding)",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0085633",
+  "name": "Mood Changes",
+  "type": "Symptom",
+  "cui": "C0085633",
+  "umls_name": "Mood swings",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Mood Swings"
+  ]
+ },
+ {
+  "id": "C2939186",
+  "name": "Mood Issues",
+  "type": "Symptom",
+  "cui": "C2939186",
+  "umls_name": "Disturbance in mood",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Mood Disturbances"
+  ]
+ },
+ {
+  "id": "C0231528",
+  "name": "Muscle Aches",
+  "type": "Symptom",
+  "cui": "C0231528",
+  "umls_name": "Myalgia",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:muscle and joint pain",
+  "name": "Muscle and Joint Pains",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4050373",
+  "name": "Muscle Strength",
+  "type": "Outcome",
+  "cui": "C4050373",
+  "umls_name": "Strength:Imp:Pt:Musculoskeletal system:Ord",
+  "semantic_types": [
+   "Clinical Attribute"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:mymenoplan",
+  "name": "MyMenoPlan",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0027404",
+  "name": "Narcolepsy",
+  "type": "Condition",
+  "cui": "C0027404",
+  "umls_name": "Narcolepsy",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5848873",
+  "name": "Neurokinin 3 Receptor Antagonists",
+  "type": "Medication",
+  "cui": "C5848873",
+  "umls_name": "Neurokinin 3 Receptor Antagonist [EPC]",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:new multiple vertebral fracture",
+  "name": "New Multiple Vertebral Fractures",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "2 or More",
+   "New Multiple (2 or More) Vertebral Fractures"
+  ]
+ },
+ {
+  "id": "N:new vertebral fracture",
+  "name": "New Vertebral Fractures",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Number of Participants With New Vertebral Fractures"
+  ]
+ },
+ {
+  "id": "C0028081",
+  "name": "Night Sweats",
+  "type": "Symptom",
+  "cui": "C0028081",
+  "umls_name": "Night sweats",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "night sweats"
+  ]
+ },
+ {
+  "id": "N:non hormonal medicine",
+  "name": "Non-Hormonal Medicines",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Non-hormonal medicines"
+  ]
+ },
+ {
+  "id": "N:non hormonal treatment for hot flash",
+  "name": "Non-hormonal treatment for hot flashes",
+  "type": "Treatment",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "non-hormonal treatment for hot flashes"
+  ]
+ },
+ {
+  "id": "N:nonhormone medicine",
+  "name": "Nonhormone Medicines",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:number of participant with cbr",
+  "name": "Number of Participants With CBR",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4759928",
+  "name": "Obesity",
+  "type": "Condition",
+  "cui": "C4759928",
+  "umls_name": "BODY MASS INDEX QUANTITATIVE TRAIT LOCUS 20",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C6053235",
+  "name": "Objective Response Rate",
+  "type": "Outcome",
+  "cui": "C6053235",
+  "umls_name": "RECIST Study Objective Response Rate",
+  "semantic_types": [
+   "Quantitative Concept"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C2351970",
+  "name": "Odanacatib",
+  "type": "Medication",
+  "cui": "C2351970",
+  "umls_name": "odanacatib",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0014939",
+  "name": "Oestrogen",
+  "type": "Medication",
+  "cui": "C0014939",
+  "umls_name": "estrogens",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:older women",
+  "name": "Older women",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "older women"
+  ]
+ },
+ {
+  "id": "C0029936",
+  "name": "Oophorectomy",
+  "type": "Condition",
+  "cui": "C0029936",
+  "umls_name": "Ovariectomy",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:oral calcitonin tablet",
+  "name": "Oral Calcitonin Tablets",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1313616",
+  "name": "Ospemifene",
+  "type": "Medication",
+  "cui": "C1313616",
+  "umls_name": "ospemifene",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0029456",
+  "name": "Osteoporosis",
+  "type": "Condition",
+  "cui": "C0029456",
+  "umls_name": "Osteoporosis",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:other type of fracture",
+  "name": "Other types of fractures",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "other types of fractures"
+  ]
+ },
+ {
+  "id": "C0424575",
+  "name": "Overall Health",
+  "type": "Outcome",
+  "cui": "C0424575",
+  "umls_name": "General health",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4086681",
+  "name": "Overall Survival",
+  "type": "Outcome",
+  "cui": "C4086681",
+  "umls_name": "Overall Survival",
+  "semantic_types": [
+   "Quantitative Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0069805",
+  "name": "Oxybutynin",
+  "type": "Medication",
+  "cui": "C0069805",
+  "umls_name": "oxybutynin",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0134394",
+  "name": "Oxybutynin Chloride",
+  "type": "Medication",
+  "cui": "C0134394",
+  "umls_name": "oxybutynin chloride",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2189071",
+  "name": "Pain During Sex",
+  "type": "Symptom",
+  "cui": "C2189071",
+  "umls_name": "vaginal pain during intercourse",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "words",
+  "synonyms": [
+   "Pain During Intercourse"
+  ]
+ },
+ {
+  "id": "C4688493",
+  "name": "Palbociclib + Letrozole",
+  "type": "Medication",
+  "cui": "C4688493",
+  "umls_name": "Letrozole/Palbociclib Regimen",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0070122",
+  "name": "Paroxetine",
+  "type": "Medication",
+  "cui": "C0070122",
+  "umls_name": "paroxetine",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:patient with serum 25 ohd below the deficiency level at 16 week of treatment",
+  "name": "Patients With Serum 25 OHD Below the Deficiency Level at 16 Weeks of Treatment",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C3178892",
+  "name": "Pelvic Floor Disorders",
+  "type": "Condition",
+  "cui": "C3178892",
+  "umls_name": "Pelvic Floor Disorders",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0877015",
+  "name": "Pelvic Organ Prolapse",
+  "type": "Condition",
+  "cui": "C0877015",
+  "umls_name": "Pelvic Organ Prolapse",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:perceived quality of information",
+  "name": "Perceived Quality of Information",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5934430",
+  "name": "Perceived Stress",
+  "type": "Symptom",
+  "cui": "C5934430",
+  "umls_name": "Perceived stress",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:percent change of ultradistal radius bone mineral density from the parent study baseline",
+  "name": "Percent Change of Ultradistal Radius Bone Mineral Density From the Parent Study Baseline",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:percentage change from baseline serum type 1 collagen c telopeptide",
+  "name": "Percentage Change From Baseline Serum Type-1 Collagen C-telopeptide",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:percentage of participant with a major nonvertebral fracture",
+  "name": "Percentage of Participants With a Major Nonvertebral Fracture",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:percentage of participant with multiple new or worsening vertebral fracture through month 24",
+  "name": "Percentage of Participants With Multiple New or Worsening Vertebral Fractures Through Month 24",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:percentage of participant with new vertebral fracture through month 12",
+  "name": "Percentage of Participants With New Vertebral Fractures Through Month 12",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:percentage of responder",
+  "name": "Percentage of Responders",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:perimenopausal and postmenopausal experience",
+  "name": "Perimenopausal and Postmenopausal Experiences",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:perimenopausal care",
+  "name": "Perimenopausal Care",
+  "type": "Intervention",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0993589",
+  "name": "Perimenopause",
+  "type": "Life Stage",
+  "cui": "C0993589",
+  "umls_name": "Perimenopause",
+  "semantic_types": [
+   "Physiologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Time Before Menopause",
+   "perimenopause"
+  ]
+ },
+ {
+  "id": "N:water based personal lubricant",
+  "name": "Personal Lubricants",
+  "type": "Supplement",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Water-based personal lubricants"
+  ]
+ },
+ {
+  "id": "C5886856",
+  "name": "Physical Activity",
+  "type": "Lifestyle Factor",
+  "cui": "C5886856",
+  "umls_name": "Motor Activity",
+  "semantic_types": [
+   "Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3890554",
+  "name": "Physical Inactivity",
+  "type": "Lifestyle Factor",
+  "cui": "C3890554",
+  "umls_name": "Physical Inactivity",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0071011",
+  "name": "Phytoestrogens",
+  "type": "Supplement",
+  "cui": "C0071011",
+  "umls_name": "Phytoestrogens",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0071097",
+  "name": "Pioglitazone",
+  "type": "Medication",
+  "cui": "C0071097",
+  "umls_name": "pioglitazone",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:pooled clinical vertebral and non vertebral fragility fracture",
+  "name": "Pooled Clinical Vertebral and Non-Vertebral Fragility Fractures",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0235162",
+  "name": "Poor Sleep",
+  "type": "Symptom",
+  "cui": "C0235162",
+  "umls_name": "Difficulty sleeping",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Poor Quality Sleep"
+  ]
+ },
+ {
+  "id": "C0206159",
+  "name": "Post Menopause",
+  "type": "Life Stage",
+  "cui": "C0206159",
+  "umls_name": "Postmenopause",
+  "semantic_types": [
+   "Organism Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Some Time After Menopause",
+   "postmenopausal period"
+  ]
+ },
+ {
+  "id": "C0032776",
+  "name": "Postmenopausal Bleeding",
+  "type": "Symptom",
+  "cui": "C0032776",
+  "umls_name": "Postmenopausal bleeding",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0029458",
+  "name": "Postmenopausal Osteoporosis",
+  "type": "Condition",
+  "cui": "C0029458",
+  "umls_name": "Osteoporosis, Postmenopausal",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "postmenopausal osteoporosis"
+  ]
+ },
+ {
+  "id": "N:postmenopausal women",
+  "name": "Postmenopausal women",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "postmenopausal women"
+  ]
+ },
+ {
+  "id": "N:postmenopausal women under age 65",
+  "name": "Postmenopausal Women under age 65",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:preference for once monthly dosing",
+  "name": "Preference for Once-monthly Dosing",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0549206",
+  "name": "Pregnancy",
+  "type": "Condition",
+  "cui": "C0549206",
+  "umls_name": "Patient currently pregnant",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5441801",
+  "name": "Premarin",
+  "type": "Medication",
+  "cui": "C5441801",
+  "umls_name": "Climopax",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0033046",
+  "name": "Premenstrual Syndrome",
+  "type": "Condition",
+  "cui": "C0033046",
+  "umls_name": "Premenstrual syndrome",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:prevention of postmenopausal osteoporosis",
+  "name": "Prevention of Postmenopausal Osteoporosis",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0373705",
+  "name": "Progesterone",
+  "type": "Biomarker",
+  "cui": "C0373705",
+  "umls_name": "Progesterone measurement",
+  "semantic_types": [
+   "Laboratory Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3536710",
+  "name": "Progestin",
+  "type": "Medication",
+  "cui": "C3536710",
+  "umls_name": "Progestin [EPC]",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0033306",
+  "name": "Progestogen",
+  "type": "Medication",
+  "cui": "C0033306",
+  "umls_name": "Progestins",
+  "semantic_types": [
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0242792",
+  "name": "Progression-free Survival",
+  "type": "Outcome",
+  "cui": "C0242792",
+  "umls_name": "Progression-Free Survival",
+  "semantic_types": [
+   "Quantitative Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5548092",
+  "name": "Quality of Life",
+  "type": "Outcome",
+  "cui": "C5548092",
+  "umls_name": "Good quality of life",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0085134",
+  "name": "Quitting Smoking",
+  "type": "Lifestyle Factor",
+  "cui": "C0085134",
+  "umls_name": "Cessation of smoking",
+  "semantic_types": [
+   "Individual Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0871211",
+  "name": "Readability",
+  "type": "Outcome",
+  "cui": "C0871211",
+  "umls_name": "Readability",
+  "semantic_types": [
+   "Qualitative Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:reduced sex drive",
+  "name": "Reduced Sex Drive",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:reduction in mortality",
+  "name": "Reductions in Mortality",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0582191",
+  "name": "Regular Exercise",
+  "type": "Lifestyle Factor",
+  "cui": "C0582191",
+  "umls_name": "Regular exercise (observable entity)",
+  "semantic_types": [
+   "Daily or Recreational Activity"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0815170",
+  "name": "Regular Physical Activity",
+  "type": "Lifestyle Factor",
+  "cui": "C0815170",
+  "umls_name": "regular physical activity",
+  "semantic_types": [
+   "Daily or Recreational Activity"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0035258",
+  "name": "Restless Legs Syndrome",
+  "type": "Condition",
+  "cui": "C0035258",
+  "umls_name": "Restless Legs Syndrome",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4045494",
+  "name": "Ribociclib",
+  "type": "Medication",
+  "cui": "C4045494",
+  "umls_name": "ribociclib",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4477758",
+  "name": "Ribociclib and Letrozole",
+  "type": "Intervention",
+  "cui": "C4477758",
+  "umls_name": "Ribociclib/Letrozole",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:risk for age related disease",
+  "name": "Risk for Age-related Diseases",
+  "type": "Risk Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:risk of breast cancer",
+  "name": "Risk of Breast Cancer",
+  "type": "Risk Factor",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "risk of breast cancer"
+  ]
+ },
+ {
+  "id": "N:risk of chronic condition",
+  "name": "Risk of Chronic Conditions",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4229680",
+  "name": "Risk of Endometrial Cancer",
+  "type": "Outcome",
+  "cui": "C4229680",
+  "umls_name": "Increased risk of endometrial cancer",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C1113667",
+  "name": "Risk of heart disease",
+  "type": "Condition",
+  "cui": "C1113667",
+  "umls_name": "heart disease risk",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "risk of heart disease"
+  ]
+ },
+ {
+  "id": "C0747079",
+  "name": "Risk of osteoporosis",
+  "type": "Outcome",
+  "cui": "C0747079",
+  "umls_name": "osteoporosis risk",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "risk of osteoporosis"
+  ]
+ },
+ {
+  "id": "N:risk of ovarian cancer",
+  "name": "Risk of ovarian cancer",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "risk of ovarian cancer"
+  ]
+ },
+ {
+  "id": "C4714973",
+  "name": "Risk of stroke",
+  "type": "Condition",
+  "cui": "C4714973",
+  "umls_name": "Risk Control: Stroke",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": [
+   "risk of stroke"
+  ]
+ },
+ {
+  "id": "C3661283",
+  "name": "Romosozumab",
+  "type": "Medication",
+  "cui": "C3661283",
+  "umls_name": "romosozumab",
+  "semantic_types": [
+   "Amino Acid, Peptide, or Protein",
+   "Pharmacologic Substance",
+   "Immunologic Factor"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0289313",
+  "name": "Rosiglitazone",
+  "type": "Medication",
+  "cui": "C0289313",
+  "umls_name": "rosiglitazone",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "rosiglitazone"
+  ]
+ },
+ {
+  "id": "N:safety and effectiveness",
+  "name": "Safety and Effectiveness",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:safety compared to other form of hormone therapy",
+  "name": "Safety compared to other forms of hormone therapy",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "safety compared to other forms of hormone therapy"
+  ]
+ },
+ {
+  "id": "C0576743",
+  "name": "Screening for Osteoporosis",
+  "type": "Intervention",
+  "cui": "C0576743",
+  "umls_name": "Screening for osteoporosis (procedure)",
+  "semantic_types": [
+   "Diagnostic Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:self efficacy for managing menopause symptom",
+  "name": "Self-Efficacy for Managing Menopause Symptoms",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C5396268",
+  "name": "Sensitive Teeth",
+  "type": "Symptom",
+  "cui": "C5396268",
+  "umls_name": "Pain on tooth percussion",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:sequential combined hrt",
+  "name": "Sequential Combined HRT",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:serious liver injury",
+  "name": "Serious Liver Injury",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:serious side effect",
+  "name": "Serious side effects",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "serious side effects"
+  ]
+ },
+ {
+  "id": "N:serum type i c telopeptide",
+  "name": "Serum Type I C-telopeptide",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C4699388",
+  "name": "Several Cancers",
+  "type": "Condition",
+  "cui": "C4699388",
+  "umls_name": "Severe cancer",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C3842290",
+  "name": "Several Years",
+  "type": "Outcome",
+  "cui": "C3842290",
+  "umls_name": "Over several years",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C5707743",
+  "name": "Severe Liver Disease",
+  "type": "Condition",
+  "cui": "C5707743",
+  "umls_name": "Severe Liver Disease",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:severity of hot flash",
+  "name": "Severity of Hot Flashes",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0856619",
+  "name": "Sexual Problems",
+  "type": "Symptom",
+  "cui": "C0856619",
+  "umls_name": "Sexual problem",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C0036916",
+  "name": "Sexually transmitted infections",
+  "type": "Condition",
+  "cui": "C0036916",
+  "umls_name": "Sexually Transmitted Diseases",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0879626",
+  "name": "Side effects",
+  "type": "Condition",
+  "cui": "C0879626",
+  "umls_name": "Adverse effects",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "side effects"
+  ]
+ },
+ {
+  "id": "C0421292",
+  "name": "Skin Changes",
+  "type": "Symptom",
+  "cui": "C0421292",
+  "umls_name": "Skin symptom change",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0424522",
+  "name": "Sleep",
+  "type": "Condition",
+  "cui": "C0424522",
+  "umls_name": "Asleep",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C0037315",
+  "name": "Sleep Apnea",
+  "type": "Condition",
+  "cui": "C0037315",
+  "umls_name": "Sleep Apnea Syndromes",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3161484",
+  "name": "Sleep Diary",
+  "type": "Intervention",
+  "cui": "C3161484",
+  "umls_name": "sleep diary (procedure)",
+  "semantic_types": [
+   "Diagnostic Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0851578",
+  "name": "Sleep Disorder",
+  "type": "Condition",
+  "cui": "C0851578",
+  "umls_name": "Sleep Disorders",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1719236",
+  "name": "Sleep Issues",
+  "type": "Condition",
+  "cui": "C1719236",
+  "umls_name": "Sleep-cycle issues",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "words",
+  "synonyms": []
+ },
+ {
+  "id": "C0700201",
+  "name": "Sleep problems",
+  "type": "Symptom",
+  "cui": "C0700201",
+  "umls_name": "Dyssomnias",
+  "semantic_types": [
+   "Mental or Behavioral Dysfunction"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Sleep Problems",
+   "sleep problems"
+  ]
+ },
+ {
+  "id": "C0424563",
+  "name": "Sleep Quality",
+  "type": "Outcome",
+  "cui": "C0424563",
+  "umls_name": "Quality of sleep",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0453996",
+  "name": "Smoking Tobacco",
+  "type": "Lifestyle Factor",
+  "cui": "C0453996",
+  "umls_name": "Tobacco smoking behavior",
+  "semantic_types": [
+   "Individual Behavior"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0024902",
+  "name": "Sore Breasts",
+  "type": "Symptom",
+  "cui": "C0024902",
+  "umls_name": "Mastodynia",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4076257",
+  "name": "Soy",
+  "type": "Food",
+  "cui": "C4076257",
+  "umls_name": "SOY ISOFLAVONES",
+  "semantic_types": [
+   "Organic Chemical"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Soy Isoflavones"
+  ]
+ },
+ {
+  "id": "C0074926",
+  "name": "Soy Protein",
+  "type": "Supplement",
+  "cui": "C0074926",
+  "umls_name": "Soy Proteins",
+  "semantic_types": [
+   "Amino Acid, Peptide, or Protein",
+   "Pharmacologic Substance",
+   "Biologically Active Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:soy protein supplement",
+  "name": "Soy Protein Supplements",
+  "type": "Supplement",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:soy based treatment",
+  "name": "Soy-based Treatments",
+  "type": "Treatment",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:stomatitis grade 2",
+  "name": "Stomatitis Grade ≥ 2",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0150788",
+  "name": "Stress Management",
+  "type": "Lifestyle Factor",
+  "cui": "C0150788",
+  "umls_name": "Stress management",
+  "semantic_types": [
+   "Health Care Activity"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C5977286",
+  "name": "Stroke",
+  "type": "Condition",
+  "cui": "C5977286",
+  "umls_name": "Stroke (heart beat)",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Strokes",
+   "stroke"
+  ]
+ },
+ {
+  "id": "N:sudden or frequent need to urinate",
+  "name": "Sudden or Frequent Need to Urinate",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0740421",
+  "name": "Surgical Menopause",
+  "type": "Condition",
+  "cui": "C0740421",
+  "umls_name": "Postsurgical menopause",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3179535",
+  "name": "Suvorexant",
+  "type": "Medication",
+  "cui": "C3179535",
+  "umls_name": "suvorexant",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0038990",
+  "name": "Sweating",
+  "type": "Symptom",
+  "cui": "C0038990",
+  "umls_name": "Sweating",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1457887",
+  "name": "Symptoms",
+  "type": "Symptom",
+  "cui": "C1457887",
+  "umls_name": "Symptoms",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "symptoms"
+  ]
+ },
+ {
+  "id": "N:symptom of menopause",
+  "name": "Symptoms of Menopause",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0376403",
+  "name": "Tai chi",
+  "type": "Intervention",
+  "cui": "C0376403",
+  "umls_name": "Tai Ji",
+  "semantic_types": [
+   "Daily or Recreational Activity"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0070093",
+  "name": "Teriparatide",
+  "type": "Medication",
+  "cui": "C0070093",
+  "umls_name": "teriparatide",
+  "semantic_types": [
+   "Amino Acid, Peptide, or Protein",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C4721537",
+  "name": "Testosterone",
+  "type": "Medication",
+  "cui": "C4721537",
+  "umls_name": "Therapeutic Testosterone",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:the change of life",
+  "name": "The change of life",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Normal Stage of Life"
+  ]
+ },
+ {
+  "id": "N:thinning of the vaginal wall",
+  "name": "Thinner vaginal tissue",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "Thinning of the vaginal wall"
+  ]
+ },
+ {
+  "id": "C0076660",
+  "name": "Tibolone",
+  "type": "Medication",
+  "cui": "C0076660",
+  "umls_name": "tibolone",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C2985467",
+  "name": "Time to Progression",
+  "type": "Outcome",
+  "cui": "C2985467",
+  "umls_name": "Time to Progression",
+  "semantic_types": [
+   "Temporal Concept"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Investigator Assessed",
+   "Time to Progression (Investigator Assessed)"
+  ]
+ },
+ {
+  "id": "N:time to tumor progression",
+  "name": "Time to Tumor Progression",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0015672",
+  "name": "Tiredness",
+  "type": "Symptom",
+  "cui": "C0015672",
+  "umls_name": "Fatigue",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0740009",
+  "name": "Tobacco",
+  "type": "Supplement",
+  "cui": "C0740009",
+  "umls_name": "Nicotiana tabacum",
+  "semantic_types": [
+   "Plant"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:total body bone mineral density",
+  "name": "Total Body Bone Mineral Density",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:total hip bone mineral density",
+  "name": "Total Hip Bone Mineral Density",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:total lumbar spine bone mineral density",
+  "name": "Total Lumbar Spine Bone Mineral Density",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1705488",
+  "name": "Transgender Men",
+  "type": "Population",
+  "cui": "C1705488",
+  "umls_name": "Female-to-Male Transsexual, Self-Report",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "C2700061",
+  "name": "Transition",
+  "type": "Condition",
+  "cui": "C2700061",
+  "umls_name": "Transition (action)",
+  "semantic_types": [
+   "Activity"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:trend on sleep",
+  "name": "Trends on Sleep",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:trochanter bone mineral density",
+  "name": "Trochanter Bone Mineral Density",
+  "type": "Biomarker",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0037317",
+  "name": "Trouble Sleeping",
+  "type": "Symptom",
+  "cui": "C0037317",
+  "umls_name": "Sleep disturbances",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0011860",
+  "name": "Type 2 Diabetes",
+  "type": "Condition",
+  "cui": "C0011860",
+  "umls_name": "Diabetes Mellitus, Non-Insulin-Dependent",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:u s food and drug administration",
+  "name": "U.S. Food and Drug Administration",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:understanding sleep habit",
+  "name": "Understanding Sleep Habits",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:unopposed estrogen",
+  "name": "Unopposed Estrogen",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:urgent medical problem",
+  "name": "Urgent medical problem",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "urgent medical problem"
+  ]
+ },
+ {
+  "id": "C0262655",
+  "name": "Urinary Tract Infections",
+  "type": "Condition",
+  "cui": "C0262655",
+  "umls_name": "Recurrent urinary tract infection",
+  "semantic_types": [
+   "Disease or Syndrome"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Repeat Urinary Tract Infections"
+  ]
+ },
+ {
+  "id": "C0085606",
+  "name": "Urinary Urgency",
+  "type": "Symptom",
+  "cui": "C0085606",
+  "umls_name": "Urgency of micturition",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0152245",
+  "name": "Urine Leakage",
+  "type": "Symptom",
+  "cui": "C0152245",
+  "umls_name": "Extravasation of urine",
+  "semantic_types": [
+   "Pathologic Function"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0153567",
+  "name": "Uterine Cancer",
+  "type": "Condition",
+  "cui": "C0153567",
+  "umls_name": "Uterine Cancer",
+  "semantic_types": [
+   "Neoplastic Process"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C1515400",
+  "name": "Utrogestan",
+  "type": "Medication",
+  "cui": "C1515400",
+  "umls_name": "Utrogestan",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Utrogestan (micronised progesterone)",
+   "micronised progesterone"
+  ]
+ },
+ {
+  "id": "N:vaginal bleeding after menopause",
+  "name": "Vaginal bleeding after menopause",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "vaginal bleeding after menopause"
+  ]
+ },
+ {
+  "id": "N:vaginal change",
+  "name": "Vaginal Changes",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:vaginal cytology vaginal ph",
+  "name": "Vaginal Cytology + Vaginal pH",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:vaginal dehydroepiandrosterone",
+  "name": "Vaginal dehydroepiandrosterone",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:vaginal dhea",
+  "name": "Vaginal DHEA",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0241633",
+  "name": "Vaginal Dryness",
+  "type": "Symptom",
+  "cui": "C0241633",
+  "umls_name": "Vaginal dryness",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "Dry Vagina",
+   "Vaginal dryness",
+   "vaginal dryness"
+  ]
+ },
+ {
+  "id": "C1875126",
+  "name": "Vaginal estrogen",
+  "type": "Medication",
+  "cui": "C1875126",
+  "umls_name": "ESTROGENS,VAGINAL",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hormone"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "Vaginal Estrogen",
+   "Vaginal Oestrogen"
+  ]
+ },
+ {
+  "id": "N:vaginal estrogen cream",
+  "name": "Vaginal Estrogen Creams",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2189068",
+  "name": "Vaginal moisturizers",
+  "type": "Supplement",
+  "cui": "C2189068",
+  "umls_name": "vaginal moisturizer",
+  "semantic_types": [
+   "Pharmacologic Substance"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": [
+   "Vaginal Moisturizers",
+   "Vaginal moisturisers"
+  ]
+ },
+ {
+  "id": "C0429263",
+  "name": "Vaginal pH",
+  "type": "Biomarker",
+  "cui": "C0429263",
+  "umls_name": "Vaginal pH",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0567028",
+  "name": "Vaginal Problems",
+  "type": "Symptom",
+  "cui": "C0567028",
+  "umls_name": "Vaginal problem",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:vaginal wall thinning",
+  "name": "Vaginal Wall Thinning",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:vascular benefit",
+  "name": "Vascular Benefits",
+  "type": "Outcome",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C0750152",
+  "name": "Vasomotor Symptoms",
+  "type": "Symptom",
+  "cui": "C0750152",
+  "umls_name": "vasomotor symptom",
+  "semantic_types": [
+   "Sign or Symptom"
+  ],
+  "umls_match": "normalizedString",
+  "synonyms": []
+ },
+ {
+  "id": "N:venlafaxine xr",
+  "name": "Venlafaxine XR",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C3714503",
+  "name": "Vitamin D",
+  "type": "Supplement",
+  "cui": "C3714503",
+  "umls_name": "Vitamin D Drug Class",
+  "semantic_types": [
+   "Pharmacologic Substance",
+   "Vitamin"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C3714803",
+  "name": "Vitamin E",
+  "type": "Supplement",
+  "cui": "C3714803",
+  "umls_name": "Vitamin E Drug Class",
+  "semantic_types": [
+   "Pharmacologic Substance",
+   "Vitamin"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0043031",
+  "name": "Warfarin",
+  "type": "Medication",
+  "cui": "C0043031",
+  "umls_name": "warfarin",
+  "semantic_types": [
+   "Organic Chemical",
+   "Pharmacologic Substance",
+   "Hazardous or Poisonous Substance"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "N:water soluble vaginal lubricant",
+  "name": "Water-Soluble Vaginal Lubricant",
+  "type": "Treatment",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2053618",
+  "name": "Weight",
+  "type": "Condition",
+  "cui": "C2053618",
+  "umls_name": "infant weight for previous delivery (history)",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0043094",
+  "name": "Weight Gain",
+  "type": "Condition",
+  "cui": "C0043094",
+  "umls_name": "Weight Gain",
+  "semantic_types": [
+   "Finding"
+  ],
+  "umls_match": "exact",
+  "synonyms": []
+ },
+ {
+  "id": "C0043237",
+  "name": "WHO",
+  "type": "Population",
+  "cui": "C0043237",
+  "umls_name": "World Health Organization",
+  "semantic_types": [
+   "Health Care Related Organization"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:whole body estrogen",
+  "name": "Whole-body Estrogen",
+  "type": "Medication",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:womb protection",
+  "name": "Womb protection",
+  "type": "Condition",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "womb protection"
+  ]
+ },
+ {
+  "id": "N:women age 65 and older",
+  "name": "Women age 65 and older",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:women with a personal or strong family history of blood clot cardiovascular disease or breast uterine or ovarian cancer",
+  "name": "Women with a Personal or Strong Family History of Blood Clots, Cardiovascular Disease, or Breast, Uterine, or Ovarian Cancer",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C2737276",
+  "name": "Women's Health Initiative",
+  "type": "Condition",
+  "cui": "C2737276",
+  "umls_name": "Women's Health Initiative",
+  "semantic_types": [
+   "Intellectual Product"
+  ],
+  "umls_match": "exact_type_mismatch",
+  "synonyms": []
+ },
+ {
+  "id": "N:women s live",
+  "name": "Women's lives",
+  "type": "Population",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": [
+   "women's lives"
+  ]
+ },
+ {
+  "id": "N:worst grade abdominal pain",
+  "name": "Worst Grade Abdominal Pain",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade bone pain",
+  "name": "Worst Grade Bone Pain",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade fatigue",
+  "name": "Worst Grade Fatigue",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade headache",
+  "name": "Worst Grade Headache",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade hot flash",
+  "name": "Worst Grade Hot Flashes",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade nausea",
+  "name": "Worst Grade Nausea",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "N:worst grade vomiting",
+  "name": "Worst Grade Vomiting",
+  "type": "Symptom",
+  "cui": null,
+  "umls_name": null,
+  "semantic_types": [],
+  "umls_match": null,
+  "synonyms": []
+ },
+ {
+  "id": "C1883583",
+  "name": "Yoga",
+  "type": "Treatment",
+  "cui": "C1883583",
+  "umls_name": "Yoga",
+  "semantic_types": [
+   "Therapeutic or Preventive Procedure"
+  ],
+  "umls_match": "exact",
+  "synonyms": [
+   "yoga"
+  ]
+ }
+]

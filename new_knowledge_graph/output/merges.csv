@@ -1,0 +1,49 @@
+kind,concept,umls_name,names
+umls,C0600142,Hot flushes,Hot Flashes | Hot flushes | Menopausal hot flashes
+umls,C0085633,Mood swings,Mood Changes | Mood Swings
+umls,C1875126,"ESTROGENS,VAGINAL",Vaginal estrogen | Vaginal Oestrogen
+umls,C4478566,Low estrogen levels,Low Estrogen Levels | Lower Levels of Estrogen
+umls,C0282402,Hormone replacement therapy,Hormone Replacement Therapy | HRT | Menopausal Hormone Therapy
+umls,C0016977,Gall Bladder Diseases,Gall Bladder Disease | Gallbladder Disease
+umls,C4303540,Premature ovarian insufficiency,Early Menopause | Premature Menopause
+umls,C2189068,vaginal moisturizer,Vaginal moisturisers | Vaginal moisturizers
+umls,C5700142,irregular menstruation (diagnosis),Irregular Menstrual Cycle | Irregular Periods
+umls,C0009244,Cognitive Therapy,Cognitive-Behavioral Therapy | Cognitive behavioural therapy
+umls,C0018681,Headache,Headaches | Headache
+umls,C0241633,Vaginal dryness,Dry Vagina | Vaginal Dryness
+umls,C4076257,SOY ISOFLAVONES,Soy | Soy Isoflavones
+umls,C0005938,Bone Density,Bone Density | Bone Mineral Density
+umls,C0262655,Recurrent urinary tract infection,Repeat Urinary Tract Infections | Urinary Tract Infections
+umls,C0235162,Difficulty sleeping,Poor Quality Sleep | Poor Sleep
+umls,C3809276,Thin bones,Bone Thinning | Thinning of Bones
+umls,C0206159,Postmenopause,Post Menopause | Postmenopausal period
+umls,C0344315,Depressed mood,Depressed Mood | Depression | Low mood
+llm,C2189071,vaginal pain during intercourse,Pain During Sex -> Pain During Intercourse
+llm,N:thinning of the vaginal wall,,Thinner vaginal tissue -> Thinning of the vaginal wall
+llm,N:calcium rich food,,Calcium from Food -> Calcium-rich food
+llm,C0236075,Menopausal symptom,Menopause Symptoms -> Menopausal Symptoms
+llm,C0206159,Postmenopause,Some Time After Menopause -> Post Menopause
+llm,C5700142,irregular menstruation (diagnosis),Irregular or heavier periods -> Irregular Periods
+llm,C0003289,Antidepressive Agents,Certain Antidepressants -> Antidepressants
+llm,C0279494,Estrogen Therapy,Estrogen Only Therapy -> Estrogen Therapy
+llm,C0452415,"Diet, Healthy","Healthy, Balanced Diet -> Healthy Diet"
+llm,C0029453,Osteopenia,Bone Density Loss -> Bone Loss
+llm,N:water based personal lubricant,,Personal Lubricants -> Water-based personal lubricants
+llm,N:change to your period,,Changes in Periods -> Change to your periods
+llm,N:the change of life,,Normal Stage of Life -> The change of life
+llm,C0993589,Perimenopause,Time Before Menopause -> Perimenopause
+llm,C1504473,Herbal Supplements,Herbal remedies -> Herbal Supplements
+llm,N:change in menstrual cycle,,Menstrual Cycle Changes -> Changes in Menstrual Cycle
+llm,C2939186,Disturbance in mood,Mood Issues -> Mood Disturbances
+llm,N:femoral neck bone mineral density,,Femoral Neck Density -> Femoral Neck Bone Mineral Density
+llm,N:new vertebral fracture,,Number of Participants With New Vertebral Fractures -> New Vertebral Fractures
+llm,N:mean frequency of moderate and severe hot flash at week 4,,Average Daily Number of Moderate to Severe Hot Flushes at Week 4 -> Mean Frequency of Moderate and Severe Hot Flashes at Week 4
+llm,N:mean frequency of moderate and severe hot flash at week 12,,Average Daily Number of Moderate to Severe Hot Flushes at Week 12 -> Mean Frequency of Moderate and Severe Hot Flashes at Week 12
+llm,N:mean composite daily severity of hot flash at week 12,,Average Daily Severity of Hot Flushes at Week 12 -> Mean Composite Daily Severity of Hot Flashes at Week 12
+llm,N:moderate to severe hot flash,,Moderate and Severe Hot Flushes -> Moderate to Severe Hot Flashes
+llm,N:lumbar spine bone mineral density,,Lumbar Spine Areal Bone Mineral Density -> Lumbar Spine Bone Mineral Density
+llm,N:average daily frequency of moderate severe vasomotor symptom,,Mean Change in the Number of Moderate to Severe Vasomotor Symptoms Per Day -> Average Daily Frequency of Moderate/Severe Vasomotor Symptoms
+llm,N:rate of first clinical fracture,,Clinical Fracture -> Rate of First Clinical Fracture
+llm,C1252951,estradiol Vaginal Cream,Estrace® Cream -> Estradiol Vaginal Cream
+llm,N:average daily severity of hot flush at week 4,,Mean Composite Daily Severity of Hot Flashes at Week 4 -> Average Daily Severity of Hot Flushes at Week 4
+llm,C0005938,Bone Density,Bone Mineral Density at the Lumbar Spine -> Bone Mineral Density
